@@ -8,8 +8,11 @@ node_modules/
 .turbo/
 dist/
 .next/
+*.tsbuildinfo
 .venv/
 __pycache__/
+.ruff_cache/
+.pytest_cache/
 
 # system
 .DS_Store
