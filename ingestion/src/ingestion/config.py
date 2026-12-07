@@ -6,5 +6,12 @@ class Settings(BaseSettings):
 
     database_url: str
 
+    # Optional so that services and tests that do not embed can run without a key.
+    voyage_api_key: str | None = None
+    embedding_model: str = "voyage-4"
+    embedding_dimensions: int = 1024
+    # Lower it on a rate-limited account (the free tier allows 10K tokens per minute).
+    embedding_batch_size: int = 64
+
 
 settings = Settings()
