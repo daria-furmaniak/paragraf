@@ -48,4 +48,4 @@ Each run is saved to `results/` with its configuration, so runs can be compared 
 
 | Date | Chunking | Embeddings | Answer recall@1 | Answer recall@5 | Answer MRR@5 | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-07 | `fixed-1000-200` | `voyage-4` | 0.35 |  0.782 | 0.511 | **Baseline**, 55 questions |
+| 2026-12-07 | `fixed-1000-200` | `voyage-4` | 0.35 |  0.8 | 0.555 | **Baseline**, 55 questions |

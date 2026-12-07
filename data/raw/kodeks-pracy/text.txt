@@ -280,12 +280,7 @@ pełnym wymiarze czasu pracy – jest niedopuszczalna.
 Art. 12. (uchylony)
 Art. 13. Pracownik ma prawo do godziwego wynagrodzenia za pracę. Warunki realizacji tego prawa określają przepisy
 prawa pracy oraz polityka państwa w dziedzinie płac, w szczególności poprzez ustalanie minimalnego wynagrodzenia za
-yngestion run ruff check .
-git add .
-git commit -m "feat(ingestion): fetch the Labour Code PDF and extract its text"
-git push -u origin feat/fetch-labour-code
-gh pr create --fill
-racę.
+pracę.
 Art. 14. Pracownik ma prawo do wypoczynku, który zapewniają przepisy o czasie pracy, dniach wolnych od pracy
 oraz o urlopach wypoczynkowych.
 Art. 15. Pracodawca jest obowiązany zapewnić pracownikom bezpieczne i higieniczne warunki pracy.
