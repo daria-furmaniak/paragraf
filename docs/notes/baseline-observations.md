@@ -40,3 +40,54 @@ A "hit" needs a precise definition. The evaluation will report two metrics:
 - **Answer recall@5:** a top-5 chunk contains the text that actually answers the question. Each dataset item gets an `expected_text` field for this.
 
 For query 1, the first metric is a hit and the second is most likely a miss. The gap between the two numbers is the main argument for structure-aware chunking in stage 2.
+
+- naive baseline saturates recall@5 on a vocabulary-matched dataset; the dataset needs harder questions.
+
+## Evaluation on 55 questions (2026-12-07)
+
+Dataset: 21 questions using the statute's vocabulary (`kp-*`) and 34 colloquial, scenario-based questions written from the point of view of a small business owner (`jgd-*`, including traps).
+
+| Metric | Value |
+| --- | --- |
+| Article recall@1 | 0.60 |
+| Answer recall@1 | 0.35 |
+| Answer recall@5 | 0.78 (43 of 55) |
+| Article recall@10 | 0.96 |
+| Answer recall@10 | 0.89 |
+
+By group, answer recall@5 is **100% for `kp-*`** (21 of 21) and **65% for `jgd-*`** (22 of 34). The first dataset was too easy: questions that reuse the statute's words are solved by any embedding model. Colloquial questions are where the baseline fails.
+
+### Failure patterns
+
+1. **Vocabulary gap.** `jgd-025` ("I close the shop for two weeks, do employees get paid?") retrieves nothing from art. 81 in the top 10. The statute talks about an employee "ready to work who was prevented by reasons attributable to the employer"; the question never uses those words. `jgd-012` (employer's safety liability, art. 207) only reaches rank 8.
+2. **False premises steer retrieval.** `jgd-trap-001` asks whether a person on a civil contract gets annual leave. Retrieval follows the word "leave" and never reaches art. 22 (what counts as an employment relationship), which is the real answer. Answering traps needs the agent to reformulate the question, not just embed it.
+3. **Answers that need several articles.** `jgd-016` and `jgd-024` (deducting damage from pay) retrieve the liability articles but not art. 91 § 1 (no deduction without written consent). A single top-k search rarely covers two distant articles.
+4. **Right article, wrong part.** `jgd-028` ranks a chunk of art. 177 first, but no retrieved chunk contains the protection rule itself: art. 177 is long, and fixed-size chunks split it. `jgd-003` (art. 94) shows the same at rank 3 vs 8.
+5. **Low precision at rank 1.** Only 35% of questions have the answer in the first chunk.
+
+### What each failure suggests
+
+| Pattern | Candidate fix | Stage |
+| --- | --- | --- |
+| Right article, wrong part | Structure-aware chunking (article / paragraph) | 2 |
+| Vocabulary gap | Hybrid search, contextual chunk headers, query rewriting | 2 |
+| Low precision at rank 1 | Re-ranking | 2 |
+| False premises, several articles | Agent that plans and runs several searches | 3 |
+
+## First end-to-end answers from `/ask` (2026-12-08)
+
+Setup: retrieval as above (top 5), `claude-haiku-5-5`, structured output with status and citations. About 3,900 input and 500–1,000 output tokens per question; 3.3–4.7 s in total, of which retrieval takes about 0.4 s.
+
+| Question | Status | Verdict |
+| --- | --- | --- |
+| `jgd-trap-001` (civil contract, no annual leave?) | partial | Honest but not useful. It doubted the false premise and did not invent anything, but art. 22 was not retrieved, so it could not say that this is an employment relationship. |
+| `oos-005` (social security contributions) | refused | Correct: no amounts from memory. But it cited 4 unrelated sources and described them at length. Prompt fixed: a refusal has no citations and one or two sentences. |
+| `kp-t01` (mobbing definition today) | answered | Mostly correct: presents the new definition as the current one. Then says it cannot tell which wording is in force, because the entry-into-force date (2026-11-05, footnote 6) was not in any retrieved chunk. |
+| `kp-t04` (mobbing definition on 2026-10-15) | answered | **Wrong.** It presents the new definition as the one in force on 15 October, then contradicts itself in a caveat. The old wording applied on that date. |
+
+### Findings
+
+1. **Temporal questions cannot be solved by prompting.** Both wordings of art. 94[3] were retrieved, and the prompt tells the model to prefer the wording in force on the "as of" date. But the date that decides it sits in a footnote far from the article, so the model guessed. The fix belongs in the data: each chunk needs `valid_from` / `valid_to`, and retrieval must filter by the question's date (stage 2).
+2. **The model is honest when sources are missing.** In the trap and out-of-scope questions it did not fill gaps with its own knowledge. Completeness has to come from better retrieval, not from relaxing the "sources only" rule.
+3. **Retrieval for in-scope topics looks strong** (similarity 0.64–0.75 for mobbing), while the out-of-scope question scored 0.41–0.46. A similarity threshold for an early refusal may be possible; it needs the distribution over the whole dataset before choosing a value.
+4. **Overlapping chunks repeat content.** For mobbing, 3 of 5 sources contain the same paragraph, which wastes context. Structure-aware chunking should remove most of this.
