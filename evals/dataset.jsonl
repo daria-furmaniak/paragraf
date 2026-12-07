@@ -1,0 +1,3 @@
+{"id": "kp-001", "question": "Ile wynosi okres wypowiedzenia umowy o pracę na czas nieokreślony po 4 latach pracy u tego samego pracodawcy?", "expected_articles": ["KP art. 36 § 1 pkt 3"], "type": "lookup", "must_refuse": false}
+{"id": "kp-002", "question": "Ile dni urlopu wypoczynkowego przysługuje pracownikowi z 12-letnim stażem pracy?", "expected_articles": ["KP art. 154 § 1 pkt 2"], "type": "lookup", "must_refuse": false}
+{"id": "oos-001", "question": "Jaką stawkę VAT ma usługa fryzjerska?", "expected_articles": [], "type": "out_of_scope", "must_refuse": true}
