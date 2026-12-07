@@ -1,0 +1,15 @@
+# sekrety
+.env
+.env.*
+!.env.example
+
+# zależności i buildy
+node_modules/
+.turbo/
+dist/
+.next/
+.venv/
+__pycache__/
+
+# system
+.DS_Store
