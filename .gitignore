@@ -20,3 +20,6 @@ __pycache__/
 
 .ruff_cache/
 .pytest_cache/
+
+# local scratch files
+scratch_*.py
