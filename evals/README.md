@@ -44,8 +44,32 @@ Metrics, computed over in-scope questions:
 
 Each run is saved to `results/` with its configuration, so runs can be compared over time.
 
+## Answer evaluation
+
+Runs the whole dataset through the API (`POST /ask`) and checks what can be checked without a judge. Start the API first (`pnpm dev`), then:
+
+```bash
+cd ingestion
+uv run python -m ingestion.evaluate_answers --label haiku
+```
+
+- **status accuracy:** the agent refuses out-of-scope questions and does not refuse in-scope ones (an honest `partial` counts as correct for an in-scope question).
+- **refusal recall:** share of out-of-scope questions that were refused.
+- **citation hit rate:** an expected article is among the cited ones.
+- **forbidden content:** answers that contain a `must_not_include` fragment (e.g. an outdated wording).
+
+Use `--ids kp-t01 kp-t04` to check single questions without saving a result.
+
 ## Results
 
 | Date | Chunking | Embeddings | Answer recall@1 | Answer recall@5 | Answer MRR@5 | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-07 | `fixed-1000-200` | `voyage-4` | 0.35 |  0.8 | 0.555 | **Baseline**, 55 questions |
+
+### Answers
+
+| Date | Retrieval | Model | Status accuracy | Full answers | Citation hit rate | False refusals | Tokens in / out per question | Latency p50 / p95 | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 | `fixed-1000-200`, top 5 | `claude-haiku-5-5` | 0.98 | 0.48 (26 of 55) | 0.86 | 1 | 3,960 / 640 | 3.5 s / 5.0 s | **Baseline**, 62 questions |
+
+These checks do not judge whether an answer is correct. `kp-t04` passes all of them but gives the wrong wording for the date it asks about (see `docs/notes/baseline-observations.md`). An LLM judge comparing answers with `reference_answer` is planned.
