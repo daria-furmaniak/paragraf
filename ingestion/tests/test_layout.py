@@ -1,11 +1,9 @@
 import re
-from pathlib import Path
 
 import pytest
 
-from ingestion.parsing.layout import Line, _render, extract_lines, join_hyphenated
+from ingestion.parsing.layout import Line, _render, join_hyphenated
 
-LABOUR_CODE_PDF = Path(__file__).resolve().parents[2] / "data" / "raw" / "kodeks-pracy" / "text.pdf"
 MARKER = re.compile(r"\{\{fn:(\d+)\}\}")
 
 
@@ -41,8 +39,8 @@ def test_join_hyphenated_rejoins_words_split_at_line_end() -> None:
 
 
 @pytest.fixture(scope="module")
-def lines() -> list[Line]:
-    return extract_lines(LABOUR_CODE_PDF)
+def lines(labour_code_lines: list[Line]) -> list[Line]:
+    return labour_code_lines
 
 
 @pytest.fixture(scope="module")
