@@ -113,3 +113,34 @@ All 62 questions through `/ask` with `claude-haiku-5-5` (results: `evals/results
 4. **Right content, wrong article number.** `kp-t03` quotes the correct rule but attributes it to art. 18[3e] instead of 18[3d]: the chunk did not include the article heading. Structure-aware chunking should fix this.
 5. **Results vary between runs.** Two runs on the same day differed for a few questions (e.g. `kp-t04` was `partial` in the first run, and two answers had no citation list). Comparisons should use several runs or focus on large differences.
 6. **The evaluation itself needed fixes.** Superscript article numbers ("art. 94³") were first scored as misses, and an omitted `citations` field and answers cut off at 1,024 output tokens caused API errors. Each was caught by the evaluation and fixed in code or schema.
+
+## Experiment: structure-aware chunks `structure-v1` (2026-12-08)
+
+Paragraph-level chunks with a context heading and validity dates (ADR-003), filtered by the question's date. Same dataset, embeddings and model as the baselines.
+
+| Metric | `fixed-1000-200` | `structure-v1` |
+| --- | --- | --- |
+| Answer recall@1 | 0.35 | **0.51** |
+| Answer recall@5 | **0.80** | 0.64 |
+| Answer recall@10 | **0.89** | 0.73 |
+| Answer MRR@5 | 0.555 | 0.555 |
+| Full answers from `/ask` | 0.48 | 0.46 |
+| Citation hit rate | 0.86 | 0.76 |
+| Input tokens per question | 3,960 | **2,490** |
+
+### What improved
+
+- **Questions in the statute's words are solved at rank 1.** All 21 `kp-*` questions have the answer in the top 2, 18 of them at rank 1.
+- **Temporal questions are correct.** `kp-t04` (mobbing on 2026-10-15) now gets only the old wording and answers with it; `kp-t03` cites the right article (18[3d]). No answer contains forbidden content. The date filter solved what prompting could not.
+- **Input tokens dropped by 37%**, because five paragraphs are shorter than five 1,000-character windows.
+
+### What got worse
+
+- **Coverage for colloquial questions dropped.** Several `jgd-*` questions that the baseline answered in the top 5 now miss entirely (e.g. `jgd-001`, `jgd-012`, `jgd-016`, `jgd-024`). Checked: every `expected_text` is contained in some unit, so this is a retrieval effect, not a measurement error.
+- **Likely cause:** a 1,000-character window covers several neighbouring paragraphs, so a vaguely worded question has more text to match. A single paragraph is precise but narrow, and five of them carry less context in total.
+
+### Next experiments
+
+1. **Small-to-big retrieval:** search paragraphs, but give the model the whole article for each hit. Keeps the precision of small chunks and restores context.
+2. **Hybrid search:** full-text search alongside vectors, for questions whose key words do appear in the statute.
+3. **Query rewriting:** turn colloquial questions into the statute's vocabulary before searching (the remaining misses such as art. 81 and art. 22).

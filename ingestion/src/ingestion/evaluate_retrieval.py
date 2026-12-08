@@ -103,14 +103,25 @@ def evaluate(act_id: str, chunking: str, k: int) -> None:
     unlocated = 0
     with psycopg.connect(settings.database_url) as conn:
         for item, vector in zip(items, vectors, strict=True):
+            # Only wordings in force on the question's date (fixed-size chunks have no dates).
             rows = conn.execute(
                 """
-                SELECT chunk_index, content FROM chunks
+                SELECT chunk_index, content, article FROM chunks
                 WHERE act_id = %s AND chunking = %s AND embedding_model = %s
+                  AND (valid_from IS NULL OR valid_from <= %s)
+                  AND (valid_to IS NULL OR valid_to > %s)
                 ORDER BY embedding <=> %s::vector
                 LIMIT %s
                 """,
-                (act_id, chunking, provider.model, to_pgvector(vector), FETCH_LIMIT),
+                (
+                    act_id,
+                    chunking,
+                    provider.model,
+                    item["as_of"],
+                    item["as_of"],
+                    to_pgvector(vector),
+                    FETCH_LIMIT,
+                ),
             ).fetchall()
             if not rows:
                 raise SystemExit(f"No chunks for {act_id} / {chunking} / {provider.model}")
@@ -119,11 +130,15 @@ def evaluate(act_id: str, chunking: str, k: int) -> None:
             expected_spans = [span for article in articles for span in spans.get(article, [])]
             expected_text = normalize(item["expected_text"])
             article_hits, answer_hits = [], []
-            for _, content in rows:
+            for _, content, article in rows:
                 chunk = normalize(content)
-                span = locate(chunk, full_text)
-                unlocated += span is None
-                article_hits.append(span is not None and overlaps(span, expected_spans))
+                if article is not None:
+                    # Structure-aware chunks know their article.
+                    article_hits.append(article in articles)
+                else:
+                    span = locate(chunk, full_text)
+                    unlocated += span is None
+                    article_hits.append(span is not None and overlaps(span, expected_spans))
                 answer_hits.append(expected_text in chunk)
 
             results.append(

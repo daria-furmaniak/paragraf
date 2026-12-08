@@ -33,7 +33,7 @@ export class AskService {
 
   async ask(question: string, asOf: string): Promise<AskResult> {
     const started = performance.now();
-    const chunks = await this.retrieval.search(question);
+    const chunks = await this.retrieval.search(question, asOf);
     const retrieved = performance.now();
 
     const sources = chunks.map(({ id: _id, ...chunk }, i) => ({ source: i + 1, ...chunk }));

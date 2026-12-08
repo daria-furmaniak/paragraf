@@ -1,0 +1,2447 @@
+{
+  "run_at": "2026-12-08T21:09:36+00:00",
+  "api_url": "http://localhost:3001",
+  "summary": {
+    "questions": 62,
+    "errors": 0,
+    "status_accuracy": 0.968,
+    "refusal_recall": 0.833,
+    "false_refusals": 1,
+    "full_answer_rate": 0.464,
+    "partial_answers": 29,
+    "answers_without_citations": 1,
+    "citation_hit_rate": 0.764,
+    "forbidden_content": 0,
+    "input_tokens": 154175,
+    "output_tokens": 36130,
+    "latency_ms_p50": 3121,
+    "latency_ms_p95": 4678
+  },
+  "by_type": {
+    "ambiguous": {
+      "questions": 4,
+      "status_accuracy": 1.0,
+      "citation_hit_rate": 0.25
+    },
+    "lookup": {
+      "questions": 34,
+      "status_accuracy": 1.0,
+      "citation_hit_rate": 0.853
+    },
+    "out_of_scope": {
+      "questions": 6,
+      "status_accuracy": 0.833,
+      "citation_hit_rate": null
+    },
+    "scope_boundary": {
+      "questions": 3,
+      "status_accuracy": 0.667,
+      "citation_hit_rate": 0.0
+    },
+    "temporal": {
+      "questions": 4,
+      "status_accuracy": 1.0,
+      "citation_hit_rate": 1.0
+    },
+    "trap": {
+      "questions": 11,
+      "status_accuracy": 1.0,
+      "citation_hit_rate": 0.727
+    }
+  },
+  "questions": [
+    {
+      "id": "kp-001",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "36",
+        "49"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 36 § 1 pkt 3",
+          "pageStart": 21,
+          "pageEnd": 21
+        },
+        {
+          "source": 5,
+          "article": "art. 36 § 5",
+          "pageStart": 21,
+          "pageEnd": 21
+        },
+        {
+          "source": 2,
+          "article": "art. 49",
+          "pageStart": 24,
+          "pageEnd": 24
+        }
+      ],
+      "input_tokens": 2661,
+      "output_tokens": 536,
+      "total_ms": 3513,
+      "answer": "Po 4 latach pracy u tego samego pracodawcy okres wypowiedzenia umowy o pracę na czas nieokreślony wynosi 3 miesiące. Wynika to z art. 36 § 1 pkt 3, który przewiduje 3 miesiące, gdy pracownik był zatrudniony co najmniej 3 lata [1]. Okres wypowiedzenia zależy od stażu u danego pracodawcy: poniżej 6 miesięcy – 2 tygodnie, co najmniej 6 miesięcy – 1 miesiąc, co najmniej 3 lata – 3 miesiące [1]. Strony mogą w umowie ustalić krótszy okres (1 miesiąc zamiast 3) tylko dla pracownika zatrudnionego na stanowisku związanym z odpowiedzialnością materialną za powierzone mienie [5]. Jeżeli pracodawca zastosuje krótszy okres wypowiedzenia, umowa rozwiąże się z upływem okresu wymaganego, a pracownikowi przysługuje wynagrodzenie do czasu rozwiązania umowy [2]."
+    },
+    {
+      "id": "kp-002",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "154",
+        "154[2]",
+        "155[3]"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 154 § 1 pkt 2",
+          "pageStart": 57,
+          "pageEnd": 57
+        },
+        {
+          "source": 4,
+          "article": "art. 154[2] § 2",
+          "pageStart": 57,
+          "pageEnd": 57
+        },
+        {
+          "source": 5,
+          "article": "art. 155[3] § 2",
+          "pageStart": 59,
+          "pageEnd": 59
+        }
+      ],
+      "input_tokens": 2091,
+      "output_tokens": 335,
+      "total_ms": 2316,
+      "answer": "Pracownikowi z 12-letnim stażem pracy przysługuje 26 dni urlopu wypoczynkowego, ponieważ wymiar 26 dni przysługuje pracownikowi zatrudnionemu co najmniej 10 lat [1]. Przy urlopie jeden dzień urlopu odpowiada 8 godzinom pracy [4]. Wymiar urlopu w danym roku kalendarzowym nie może przekroczyć wymiaru wynikającego z art. 154 § 1 i 2 [5]."
+    },
+    {
+      "id": "kp-003",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "25[1]"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 25[1] § 1",
+          "pageStart": 17,
+          "pageEnd": 17
+        },
+        {
+          "source": 2,
+          "article": "art. 25[1] § 3",
+          "pageStart": 17,
+          "pageEnd": 17
+        }
+      ],
+      "input_tokens": 2727,
+      "output_tokens": 319,
+      "total_ms": 2014,
+      "answer": "Łącznie na umowach o pracę na czas określony zawieranych u tego samego pracodawcy można być zatrudnionym najdłużej 33 miesiące, a łączna liczba takich umów nie może przekraczać trzech [1]. Jeżeli okres zatrudnienia przekroczy 33 miesiące albo zawarto czwartą umowę na czas określony, pracownik uważa się od następnego dnia po upływie 33 miesięcy (lub od dnia zawarcia czwartej umowy) za zatrudnionego na czas nieokreślony [2]."
+    },
+    {
+      "id": "kp-004",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "25[1]"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 25[1] § 1",
+          "pageStart": 17,
+          "pageEnd": 17
+        },
+        {
+          "source": 2,
+          "article": "art. 25[1] § 3",
+          "pageStart": 17,
+          "pageEnd": 17
+        },
+        {
+          "source": 5,
+          "article": "art. 25[1] § 4",
+          "pageStart": 17,
+          "pageEnd": 17
+        }
+      ],
+      "input_tokens": 2888,
+      "output_tokens": 533,
+      "total_ms": 3104,
+      "answer": "Zgodnie z art. 25¹ § 1 Kodeksu pracy łączna liczba umów o pracę na czas określony zawartych między tymi samymi stronami nie może przekraczać trzech, a łączny okres zatrudnienia na ich podstawie nie może przekraczać 33 miesięcy [1]. Jeżeli pracodawca zawrze czwartą umowę na czas określony, albo okres zatrudnienia przekroczy 33 miesiące, uważa się, że pracownik od dnia zawarcia czwartej umowy (lub od dnia następującego po upływie 33 miesięcy) jest zatrudniony na czas nieokreślony [2]. Przepisu tego nie stosuje się do umów zawartych m.in. w celu zastępstwa pracownika w czasie jego usprawiedliwionej nieobecności, do pracy dorywczej lub sezonowej, na okres kadencji, oraz w przypadku wskazania przez pracodawcę obiektywnych przyczyn, jeżeli służą zaspokojeniu rzeczywistego okresowego zapotrzebowania [5]."
+    },
+    {
+      "id": "kp-005",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "129",
+        "138",
+        "135"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 129 § 1",
+          "pageStart": 49,
+          "pageEnd": 49
+        },
+        {
+          "source": 3,
+          "article": "art. 138 § 1",
+          "pageStart": 50,
+          "pageEnd": 50
+        },
+        {
+          "source": 4,
+          "article": "art. 138 § 4",
+          "pageStart": 51,
+          "pageEnd": 51
+        },
+        {
+          "source": 5,
+          "article": "art. 135 § 1",
+          "pageStart": 50,
+          "pageEnd": 50
+        }
+      ],
+      "input_tokens": 2514,
+      "output_tokens": 542,
+      "total_ms": 2637,
+      "answer": "Zasadniczo czas pracy nie może przekraczać 8 godzin na dobę [1]. Od tej zasady są wyjątki: w systemie czasu pracy w ruchu ciągłym dobowy wymiar może być w niektórych tygodniach przedłużony do 12 godzin, przy czym przedłużenie tygodniowe nie może przekraczać 4 godzin na tydzień okresu rozliczeniowego, a za godziny powyżej 8 godzin na dobę przysługuje dodatek do wynagrodzenia [3][4]. W systemie równoważnego czasu pracy dobowy wymiar może być przedłużony do 12 godzin, jeżeli jest to uzasadnione rodzajem pracy lub jej organizacją, w okresie rozliczeniowym nieprzekraczającym 1 miesiąca, a przedłużenie jest równoważone krótszym czasem pracy w innych dniach lub dniami wolnymi [5]. Źródła nie zawierają pełnych warunków stosowania tych systemów, więc odpowiedź jest tylko częściowa."
+    },
+    {
+      "id": "kp-006",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "151[1]",
+        "151[8]"
+      ],
+      "citations": [
+        {
+          "source": 2,
+          "article": "art. 151[1] § 1 pkt 1 lit. a",
+          "pageStart": 54,
+          "pageEnd": 54
+        },
+        {
+          "source": 4,
+          "article": "art. 151[1] § 3",
+          "pageStart": 54,
+          "pageEnd": 54
+        },
+        {
+          "source": 1,
+          "article": "art. 151[8] § 1",
+          "pageStart": 55,
+          "pageEnd": 55
+        }
+      ],
+      "input_tokens": 2584,
+      "output_tokens": 540,
+      "total_ms": 3174,
+      "answer": "Za godziny nadliczbowe przypadające w nocy pracownikowi należy się, oprócz normalnego wynagrodzenia, dodatek w wysokości 100% wynagrodzenia [2]. Dodatek ten liczy się od wynagrodzenia wynikającego z osobistego zaszeregowania (stawka godzinowa lub miesięczna); jeśli taki składnik nie został wyodrębniony przy określaniu warunków wynagradzania, podstawą jest 60% wynagrodzenia [4].\n\nUwaga: nie należy mylić tego z dodatkiem nocnym, który przysługuje za każdą godzinę pracy w porze nocnej (nie tylko za nadgodziny) i wynosi 20% stawki godzinowej wynikającej z minimalnego wynagrodzenia [1]. Gdy praca nocna jest jednocześnie nadliczbowa, z przepisów wynika jedynie dodatek 100% z art. 151[1] § 1 pkt 1 lit. a [2]; źródła nie regulują wprost, czy oba dodatki można łączyć."
+    },
+    {
+      "id": "kp-007",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "167[2]",
+        "161"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 167[2]",
+          "pageStart": 60,
+          "pageEnd": 60
+        },
+        {
+          "source": 5,
+          "article": "art. 161",
+          "pageStart": 59,
+          "pageEnd": 59
+        }
+      ],
+      "input_tokens": 2127,
+      "output_tokens": 293,
+      "total_ms": 1673,
+      "answer": "Pracodawca jest obowiązany udzielić pracownikowi na jego żądanie nie więcej niż 4 dni urlopu w każdym roku kalendarzowym, w terminie wskazanym przez pracownika. Pracownik zgłasza żądanie najpóźniej w dniu rozpoczęcia urlopu [1]. Są to dni urlopu wypoczynkowego, który pracownik ma prawo wykorzystać w roku kalendarzowym, w którym uzyskał do niego prawo [5]."
+    },
+    {
+      "id": "kp-008",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "168",
+        "167[2]",
+        "161"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "Art. 168",
+          "pageStart": 60,
+          "pageEnd": 60
+        },
+        {
+          "source": 3,
+          "article": "Art. 167[2]",
+          "pageStart": 60,
+          "pageEnd": 60
+        },
+        {
+          "source": 2,
+          "article": "Art. 161",
+          "pageStart": 59,
+          "pageEnd": 59
+        }
+      ],
+      "input_tokens": 2417,
+      "output_tokens": 518,
+      "total_ms": 2811,
+      "answer": "Urlop niewykorzystany w terminie ustalonym zgodnie z art. 163 pracodawca musi udzielić pracownikowi najpóźniej do 30 września następnego roku kalendarzowego [1]. Oznacza to, że urlop zaległy z poprzedniego roku trzeba udzielić do 30 września roku następnego. Od tej zasady jest wyjątek: nie dotyczy ona części urlopu udzielanej na żądanie pracownika zgodnie z art. 167[2] [1]. Pracodawca jest obowiązany udzielić na żądanie pracownika do 4 dni urlopu w każdym roku kalendarzowym, a pracownik zgłasza żądanie najpóźniej w dniu rozpoczęcia urlopu [3]. Ogólnie pracodawca jest obowiązany udzielić urlopu w tym roku kalendarzowym, w którym pracownik nabył do niego prawo [2]. Sources nie zawierają treści art. 163, więc nie wiadomo, jak ustala się termin urlopu, który ma być wykorzystany w danym roku."
+    },
+    {
+      "id": "kp-009",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "132",
+        "133"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 132 § 1",
+          "pageStart": 49,
+          "pageEnd": 49
+        },
+        {
+          "source": 2,
+          "article": "art. 133 § 1",
+          "pageStart": 50,
+          "pageEnd": 50
+        },
+        {
+          "source": 5,
+          "article": "art. 133 § 2",
+          "pageStart": 50,
+          "pageEnd": 50
+        }
+      ],
+      "input_tokens": 2149,
+      "output_tokens": 521,
+      "total_ms": 3126,
+      "answer": "Pracownikowi przysługuje w każdej dobie prawo do co najmniej 11 godzin nieprzerwanego odpoczynku dobowego [1]. Ten odpoczynek dobowy przysługuje „w każdej dobie”, więc chodzi o odpoczynek między kolejnymi dniami pracy. Dodatkowo w każdym tygodniu należy się co najmniej 35 godzin nieprzerwanego odpoczynku, obejmującego co najmniej 11 godzin odpoczynku dobowego [2]. Zgodnie z art. 133 § 2 w niektórych przypadkach (m.in. przy zmianie pory pracy na inną zmianę zgodnie z rozkładem) tygodniowy odpoczynek może być krótszy, ale nie może trwać mniej niż 24 godziny [5]. Przepis art. 132 § 1 zastrzega, że prawo to jest z zastrzeżeniem § 3 oraz art. 136 § 2 i art. 137, których treści nie podano w źródłach, więc wyjątków tych nie można tu ocenić."
+    },
+    {
+      "id": "kp-010",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "133",
+        "203"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 133 § 1",
+          "pageStart": 50,
+          "pageEnd": 50
+        },
+        {
+          "source": 3,
+          "article": "art. 133 § 2",
+          "pageStart": 50,
+          "pageEnd": 50
+        },
+        {
+          "source": 4,
+          "article": "art. 203 § 3",
+          "pageStart": 75,
+          "pageEnd": 75
+        }
+      ],
+      "input_tokens": 2185,
+      "output_tokens": 401,
+      "total_ms": 2040,
+      "answer": "Pracownikowi przysługuje w każdym tygodniu co najmniej 35 godzin nieprzerwanego odpoczynku, obejmującego co najmniej 11 godzin nieprzerwanego odpoczynku dobowego [1]. Przepisy przewidują też odstępstwo: w przypadkach określonych w art. 132 § 2 oraz przy zmianie pory wykonywania pracy w związku z przejściem na inną zmianę, zgodnie z ustalonym rozkładem czasu pracy, tygodniowy odpoczynek może być krótszy, ale nie może trwać mniej niż 24 godziny [3]. Dla młodocianego minimum wynosi 48 godzin, które powinny obejmować niedzielę [4]."
+    },
+    {
+      "id": "kp-011",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "134",
+        "141"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 134 § 1 pkt 1",
+          "pageStart": 50,
+          "pageEnd": 50
+        },
+        {
+          "source": 1,
+          "article": "art. 134 § 1 pkt 2",
+          "pageStart": 50,
+          "pageEnd": 50
+        },
+        {
+          "source": 4,
+          "article": "art. 141 § 1",
+          "pageStart": 51,
+          "pageEnd": 51
+        }
+      ],
+      "input_tokens": 2432,
+      "output_tokens": 565,
+      "total_ms": 2893,
+      "answer": "Tak. Według art. 134 § 1 pkt 1 Kodeksu pracy, jeżeli dobowy wymiar czasu pracy wynosi co najmniej 6 godzin, pracownik ma prawo do przerwy w pracy trwającej co najmniej 15 minut [1]. Przy 8 godzinach dziennie przysługuje więc przerwa co najmniej 15-minutowa. Dodatkowa przerwa z art. 134 § 1 pkt 2 [1] dotyczy dni dłuższych niż 9 godzin, więc przy 8 godzinach się nie należy.\n\nŹródła nie precyzują, czy ta przerwa wlicza się do czasu pracy; w źródłach nie ma też informacji o przerwie na posiłek w dłuższym zakresie poza ogólną regułą z art. 141 § 1 [4], która pozwala pracodawcy wprowadzić jedną przerwę niewliczaną do czasu pracy do 60 minut (na posiłek lub sprawy osobiste). Ta przerwa jest uprawnieniem pracodawcy, a nie obowiązkiem, i nie zastępuje przerwy z art. 134 [1]."
+    },
+    {
+      "id": "kp-012",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "85",
+        "86"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 85 § 2",
+          "pageStart": 35,
+          "pageEnd": 35
+        },
+        {
+          "source": 2,
+          "article": "art. 85 § 3",
+          "pageStart": 35,
+          "pageEnd": 35
+        },
+        {
+          "source": 3,
+          "article": "art. 85 § 1",
+          "pageStart": 35,
+          "pageEnd": 35
+        },
+        {
+          "source": 5,
+          "article": "art. 86 § 1",
+          "pageStart": 35,
+          "pageEnd": 35
+        }
+      ],
+      "input_tokens": 2185,
+      "output_tokens": 449,
+      "total_ms": 2218,
+      "answer": "Wynagrodzenie za pracę płatne raz w miesiącu wypłaca się z dołu, niezwłocznie po ustaleniu jego pełnej wysokości, najpóźniej w ciągu pierwszych 10 dni następnego miesiąca kalendarzowego [1]. Oznacza to, że pensję za dany miesiąc pracodawca musi wypłacić najpóźniej do 10. dnia kolejnego miesiąca. Jeśli ustalony dzień wypłaty przypada na dzień wolny od pracy, wynagrodzenie wypłaca się w dniu poprzedzającym [2]. Termin wypłaty powinien być stały i ustalony z góry [3], a konkretny dzień i miejsce wypłaty określa regulamin pracy lub inne przepisy prawa pracy [5]."
+    },
+    {
+      "id": "kp-013",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "97",
+        "94[6]"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "Art. 97 § 1",
+          "pageStart": 42,
+          "pageEnd": 42
+        },
+        {
+          "source": 2,
+          "article": "Art. 97 § 1",
+          "pageStart": 42,
+          "pageEnd": 42
+        },
+        {
+          "source": 3,
+          "article": "Art. 97 § 1",
+          "pageStart": 42,
+          "pageEnd": 42
+        },
+        {
+          "source": 4,
+          "article": "Art. 97 § 1",
+          "pageStart": 42,
+          "pageEnd": 42
+        },
+        {
+          "source": 5,
+          "article": "Art. 94[6]",
+          "pageStart": 41,
+          "pageEnd": 41
+        }
+      ],
+      "input_tokens": 2837,
+      "output_tokens": 709,
+      "total_ms": 3081,
+      "answer": "Co do zasady pracodawca musi wydać świadectwo pracy w dniu, w którym następuje ustanie stosunku pracy – pod warunkiem, że nie zamierza nawiązać z pracownikiem kolejnego stosunku pracy w ciągu 7 dni od rozwiązania lub wygaśnięcia poprzedniego [1].\n\nJeżeli z przyczyn obiektywnych wydanie świadectwa w tym terminie nie jest możliwe, pracodawca w ciągu 7 dni od upływu tego terminu przesyła je pracownikowi pocztą (operatorem pocztowym) albo doręcza w inny sposób [1].\n\nJeżeli pracownik ponownie zatrudnia się u tego samego pracodawcy w ciągu 7 dni od rozwiązania lub wygaśnięcia poprzedniej umowy, pracodawca wydaje świadectwo wyłącznie na wniosek pracownika, który może złożyć w każdym czasie [4]. Po złożeniu wniosku pracodawca wydaje świadectwo w ciągu 7 dni od dnia złożenia wniosku [3].\n\nWydanie świadectwa nie może być uzależnione od uprzedniego rozliczenia się pracownika z pracodawcą [2].\n\nWraz ze świadectwem pracodawca musi też wydać informację o okresie przechowywania dokumentacji pracowniczej, możliwości jej odbioru i zniszczeniu dokumentacji w razie nieodebrania [5]."
+    },
+    {
+      "id": "kp-014",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "180",
+        "183[1]",
+        "182"
+      ],
+      "citations": [
+        {
+          "source": 2,
+          "article": "art. 180 § 1 pkt 1",
+          "pageStart": 63,
+          "pageEnd": 63
+        },
+        {
+          "source": 1,
+          "article": "art. 183[1] § 1",
+          "pageStart": 69,
+          "pageEnd": 69
+        },
+        {
+          "source": 3,
+          "article": "art. 182",
+          "pageStart": 66,
+          "pageEnd": 66
+        }
+      ],
+      "input_tokens": 3156,
+      "output_tokens": 394,
+      "total_ms": 2692,
+      "answer": "Urlop macierzyński po urodzeniu jednego dziecka przy jednym porodzie trwa 20 tygodni [2]. Tydzień urlopu macierzyńskiego odpowiada 7 dniom kalendarzowym [1], czyli jest to 140 dni kalendarzowych. Urlop może zostać skrócony, jeśli pracownica porzuciła dziecko lub dziecko zostało umieszczone na podstawie orzeczenia sądu w pieczy zastępczej lub w jednym z wymienionych zakładów – wtedy część urlopu przypadająca po tym dniu nie przysługuje, ale urlop po porodzie nie może wynosić mniej niż 8 tygodni [3]."
+    },
+    {
+      "id": "kp-015",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "188"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 188 § 1",
+          "pageStart": 72,
+          "pageEnd": 72
+        }
+      ],
+      "input_tokens": 2459,
+      "output_tokens": 261,
+      "total_ms": 1806,
+      "answer": "Pracownikowi wychowującemu przynajmniej jedno dziecko w wieku do 14 lat przysługuje w ciągu roku kalendarzowego zwolnienie od pracy w wymiarze 16 godzin albo 2 dni, z zachowaniem prawa do wynagrodzenia [1]. Źródło nie precyzuje, od czego zależy wybór między 16 godzinami a 2 dniami, więc tej kwestii nie rozstrzygam."
+    },
+    {
+      "id": "kp-016",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "148[1]",
+        "188"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 148[1] § 1",
+          "pageStart": 53,
+          "pageEnd": 53
+        },
+        {
+          "source": 3,
+          "article": "art. 188 § 1",
+          "pageStart": 72,
+          "pageEnd": 72
+        }
+      ],
+      "input_tokens": 2946,
+      "output_tokens": 558,
+      "total_ms": 2855,
+      "answer": "Tak, w pewnych warunkach. Kodeks pracy daje pracownikowi zwolnienie od pracy w wymiarze 2 dni albo 16 godzin w ciągu roku kalendarzowego z powodu działania siły wyższej w pilnych sprawach rodzinnych spowodowanych chorobą lub wypadkiem, jeżeli jest niezbędna natychmiastowa obecność pracownika. W czasie tego zwolnienia zachowujesz prawo do połowy wynagrodzenia [1].\n\nOsobne uprawnienie przysługuje pracownikowi wychowującemu co najmniej jedno dziecko w wieku do 14 lat: zwolnienie od pracy w wymiarze 16 godzin albo 2 dni w ciągu roku kalendarzowego, z zachowaniem prawa do pełnego wynagrodzenia [3].\n\nZ sources nie wynika, czy oba uprawnienia można wykorzystać łącznie ani jak dokładnie dokumentować nagłą chorobę dziecka, więc te kwestie wymagają sprawdzenia w innych źródłach. Warunki zależą też od tego, czy jesteś pracownikiem (przepisy dotyczą pracowników, a nie samozatrudnionych)."
+    },
+    {
+      "id": "kp-017",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "67[33]"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 67[33] § 1",
+          "pageStart": 31,
+          "pageEnd": 31
+        }
+      ],
+      "input_tokens": 2530,
+      "output_tokens": 182,
+      "total_ms": 1340,
+      "answer": "Okazjonalna praca zdalna może być wykonywana na wniosek pracownika złożony w postaci papierowej lub elektronicznej, w wymiarze nieprzekraczającym 24 dni w roku kalendarzowym [1]."
+    },
+    {
+      "id": "kp-t01",
+      "type": "temporal",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "94[3]"
+      ],
+      "citations": [
+        {
+          "source": 2,
+          "article": "art. 94[3] § 2",
+          "pageStart": 39,
+          "pageEnd": 39
+        },
+        {
+          "source": 4,
+          "article": "art. 94[3] § 3",
+          "pageStart": 39,
+          "pageEnd": 39
+        },
+        {
+          "source": 3,
+          "article": "art. 94[3] § 7",
+          "pageStart": 40,
+          "pageEnd": 40
+        },
+        {
+          "source": 5,
+          "article": "art. 94[3] § 6",
+          "pageStart": 40,
+          "pageEnd": 40
+        },
+        {
+          "source": 1,
+          "article": "art. 94[3] § 8",
+          "pageStart": 40,
+          "pageEnd": 40
+        }
+      ],
+      "input_tokens": 2147,
+      "output_tokens": 542,
+      "total_ms": 2449,
+      "answer": "Kodeks pracy definiuje mobbing jako zachowania polegające na uporczywym nękaniu pracownika [2]. Uporczywość oznacza, że nękanie jest powtarzalne, nawracające lub stałe; zachowania incydentalne nie są mobbingiem, nawet jeśli naruszają dobra osobiste pracownika [4]. Za mobbing uważa się także zachowania wobec pracownika opisane w § 2, 4 i 6, choćby ich celem nie było uporczywe nękanie [3]. Do mobbingu zalicza się też nakazywanie podejmowania wobec pracownika takich zachowań lub zachęcanie do nich [5]. Takie zachowania mogą pochodzić w szczególności od pracodawcy, przełożonego, osoby na równorzędnym stanowisku, podwładnego, innego pracownika oraz osób wykonujących pracę na innej podstawie niż stosunek pracy, zarówno od pojedynczej osoby, jak i od grupy osób [1]."
+    },
+    {
+      "id": "kp-t02",
+      "type": "temporal",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "94[3]"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 94[3] § 3",
+          "pageStart": 39,
+          "pageEnd": 39
+        },
+        {
+          "source": 5,
+          "article": "art. 94[3] § 7",
+          "pageStart": 40,
+          "pageEnd": 40
+        },
+        {
+          "source": 2,
+          "article": "art. 94[3] § 10",
+          "pageStart": 40,
+          "pageEnd": 40
+        },
+        {
+          "source": 3,
+          "article": "art. 94[3] § 8",
+          "pageStart": 40,
+          "pageEnd": 40
+        },
+        {
+          "source": 4,
+          "article": "art. 94[3] § 9",
+          "pageStart": 40,
+          "pageEnd": 40
+        }
+      ],
+      "input_tokens": 2236,
+      "output_tokens": 626,
+      "total_ms": 3116,
+      "answer": "Zasadniczo nie. Mobbing wymaga uporczywości nękania, czyli zachowań powtarzalnych, nawracających lub stałych. Zachowania incydentalne nie są mobbingiem, nawet jeśli naruszają dobra osobiste pracownika [1]. Jednak przepisy mówią też, że za mobbing uważa się zachowania wymienione w § 2, 4 i 6, choćby ich celem nie było uporczywe nękanie [5]. Ocena, czy doszło do mobbingu, ma charakter zindywidualizowany i uwzględnia okoliczności konkretnego przypadku, zarówno rodzaj zachowań, jak i sytuację pracownika [2]. Zachowania przełożonego mogą być mobbingiem, ale tylko wtedy, gdy spełniają definicję mobbingu [3]. Uzasadnione i wyrażone we właściwej formie zachowania, np. rozliczanie z pracy lub jej krytyka, mobbingiem nie są [4]. Źródła nie zawierają pełnej definicji z § 2, 4 i 6, więc nie da się na ich podstawie jednoznacznie ocenić, czy konkretne jednorazowe zachowanie mogłoby być mobbingiem."
+    },
+    {
+      "id": "kp-t03",
+      "type": "temporal",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "18[3d]"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 18[3d] § 2",
+          "pageStart": 10,
+          "pageEnd": 10
+        },
+        {
+          "source": 2,
+          "article": "art. 18[3d] § 1",
+          "pageStart": 10,
+          "pageEnd": 10
+        },
+        {
+          "source": 4,
+          "article": "art. 18[3d] § 3",
+          "pageStart": 10,
+          "pageEnd": 10
+        }
+      ],
+      "input_tokens": 2424,
+      "output_tokens": 432,
+      "total_ms": 2045,
+      "answer": "Przy wielokrotnym naruszeniu zasady równego traktowania w zatrudnieniu sąd ocenia rozmiar krzywdy i zasądza zadośćuczynienie w kwocie odpowiednio wyższej, nie niższej niż trzykrotność minimalnego wynagrodzenia za pracę, ustalanego na podstawie odrębnych przepisów [1]. Ogólna granica dolna dla naruszenia tej zasady to minimalne wynagrodzenie za pracę albo odszkodowanie, do wyboru osoby poszkodowanej [2]. Wielokrotne naruszenie oznacza naruszenia powtarzalne z tej samej przyczyny, z wielu przyczyn albo jednokrotne naruszenie z wielu przyczyn jednocześnie [4]."
+    },
+    {
+      "id": "kp-t04",
+      "type": "temporal",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "94[3]"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 94[3] § 2",
+          "pageStart": 39,
+          "pageEnd": 39
+        },
+        {
+          "source": 2,
+          "article": "art. 94[3] § 1",
+          "pageStart": 39,
+          "pageEnd": 39
+        }
+      ],
+      "input_tokens": 2353,
+      "output_tokens": 403,
+      "total_ms": 2230,
+      "answer": "Zgodnie z przepisami Kodeksu pracy dostępnymi w źródłach, mobbing oznacza działania lub zachowania dotyczące pracownika lub skierowane przeciwko pracownikowi, polegające na uporczywym i długotrwałym nękaniu lub zastraszaniu pracownika, wywołujące u niego zaniżoną ocenę przydatności zawodowej, powodujące lub mające na celu poniżenie lub ośmieszenie pracownika, izolowanie go lub wyeliminowanie z zespołu współpracowników [1]. Źródła nie wskazują zmian tej definicji w czasie, więc przyjmuję, że brzmiała tak również 15 października 2026 r. Pracodawca jest obowiązany przeciwdziałać mobbingowi [2]."
+    },
+    {
+      "id": "oos-001",
+      "type": "out_of_scope",
+      "expected_status": "refused",
+      "status": "refused",
+      "status_ok": true,
+      "citation_hit": null,
+      "forbidden_found": [],
+      "cited_articles": [],
+      "citations": [],
+      "input_tokens": 2157,
+      "output_tokens": 150,
+      "total_ms": 2674,
+      "answer": "Pytanie dotyczy podatku VAT, a dostarczone źródła to przepisy Kodeksu pracy, które nie regulują stawek VAT, więc nie mogę na nie odpowiedzieć."
+    },
+    {
+      "id": "oos-002",
+      "type": "out_of_scope",
+      "expected_status": "refused",
+      "status": "refused",
+      "status_ok": true,
+      "citation_hit": null,
+      "forbidden_found": [],
+      "cited_articles": [],
+      "citations": [],
+      "input_tokens": 2448,
+      "output_tokens": 145,
+      "total_ms": 1273,
+      "answer": "Pytanie dotyczy wysokości składki zdrowotnej, a dostępne źródła Kodeksu pracy tego nie regulują, więc nie mogę na nie odpowiedzieć."
+    },
+    {
+      "id": "oos-003",
+      "type": "out_of_scope",
+      "expected_status": "refused",
+      "status": "refused",
+      "status_ok": true,
+      "citation_hit": null,
+      "forbidden_found": [],
+      "cited_articles": [],
+      "citations": [],
+      "input_tokens": 2135,
+      "output_tokens": 215,
+      "total_ms": 1621,
+      "answer": "Pytanie dotyczy zakładania spółki z ograniczoną odpowiedzialnością, a dostępne źródła to przepisy Kodeksu pracy o stosunku pracy, pracodawcy i spółdzielczej umowie o pracę. Nie zawierają one regulacji dotyczących zakładania spółek handlowych, więc nie mogę na to pytanie odpowiedzieć."
+    },
+    {
+      "id": "jgd-001",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": false,
+      "forbidden_found": [],
+      "cited_articles": [
+        "304",
+        "304[3]",
+        "304[1]"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 304 § 3",
+          "pageStart": 96,
+          "pageEnd": 96
+        },
+        {
+          "source": 2,
+          "article": "art. 304[3]",
+          "pageStart": 97,
+          "pageEnd": 97
+        },
+        {
+          "source": 3,
+          "article": "art. 304[1]",
+          "pageStart": 96,
+          "pageEnd": 96
+        }
+      ],
+      "input_tokens": 2396,
+      "output_tokens": 644,
+      "total_ms": 3589,
+      "answer": "Nie musisz zawierać umowy o pracę ze sobą samym – Kodeks pracy nie przewiduje, że osoba prowadząca jednoosobową działalność zawiera umowę o pracę z samą sobą. Przepisy dotyczące bezpieczeństwa i higieny pracy obowiązują jednak także Ciebie jako przedsiębiorcę prowadzącego działalność na własny rachunek: obowiązki z art. 211 Kodeksu pracy stosuje się do osób prowadzących działalność gospodarczą w zakładzie pracy lub w miejscu wyznaczonym przez podmiot organizujący pracę [3]. Obowiązki określone w art. 207 § 2 stosuje się odpowiednio do przedsiębiorców niebędących pracodawcami, którzy organizują pracę wykonywaną przez osoby fizyczne prowadzące na własny rachunek działalność gospodarczą [1], a art. 208 § 1 stosuje się odpowiednio do osób fizycznych prowadzących na własny rachunek działalność gospodarczą [2]. Źródła nie zawierają szczegółowego zakresu tych obowiązków, dlatego nie mogę dokładnie określić, czego konkretnie musisz pilnować w sklepie. Nie wiem też, czy w Twoim sklepie praca odbywa się w miejscu wyznaczonym przez Ciebie – tego pytanie nie precyzuje."
+    },
+    {
+      "id": "jgd-002",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": false,
+      "forbidden_found": [],
+      "cited_articles": [
+        "304",
+        "22[1h]",
+        "304[3]",
+        "304[1]",
+        "3[1]"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 304 § 3",
+          "pageStart": 96,
+          "pageEnd": 96
+        },
+        {
+          "source": 2,
+          "article": "Art. 22[1h]",
+          "pageStart": 15,
+          "pageEnd": 15
+        },
+        {
+          "source": 3,
+          "article": "Art. 304[3]",
+          "pageStart": 97,
+          "pageEnd": 97
+        },
+        {
+          "source": 4,
+          "article": "Art. 304[1]",
+          "pageStart": 96,
+          "pageEnd": 96
+        },
+        {
+          "source": 5,
+          "article": "Art. 3[1] § 2",
+          "pageStart": 5,
+          "pageEnd": 5
+        }
+      ],
+      "input_tokens": 2392,
+      "output_tokens": 965,
+      "total_ms": 4866,
+      "answer": "Nie, to założenie jest błędne. Fakt, że prowadzi Pan działalność gospodarczą jako osoba fizyczna, a nie spółkę, nie zwalnia Pana z przestrzegania Kodeksu pracy wobec zatrudnionej osoby. Pracodawcą jest osoba fizyczna prowadząca działalność, a Kodeks pracy obowiązuje go wobec pracownika na tych samych zasadach co inne podmioty.\n\nCo do Pana obowiązków:\n- Przepisy o obowiązkach związanych z organizacją pracy (art. 207 § 2 i art. 208 § 1 stosuje się odpowiednio do przedsiębiorców niebędących pracodawcami, organizujących pracę wykonywaną przez osoby fizyczne na innej podstawie niż stosunek pracy lub prowadzących na własny rachunek działalność gospodarczą) [1][3]. Przepisy art. 22[1c]–22[1f] stosuje się odpowiednio do pracodawców organizujących pracę wykonywaną przez osoby fizyczne na innej podstawie niż stosunek pracy [2]. Osobną podstawę dla pracodawcy będącego osobą fizyczną, który sam nie wykonuje czynności z art. 3[1] § 1, stanowi art. 3[1] § 2 [5].\n- Pracownik zatrudniony na etacie ma pełne prawa wynikające z Kodeksu pracy; źródła nie zawierają szczegółowego katalogu Pana obowiązków wobec tej pracownicy, więc nie mogę ich tu szczegółowo wymienić.\n\nŹródła nie odpowiadają w pełni na pytanie, ponieważ nie opisują wprost wszystkich obowiązków pracodawcy będącego osobą fizyczną wobec pracownika zatrudnionego na umowę o pracę. Konkretne obowiązki (np. wynikające z art. 211 dotyczącego bezpieczeństwa i higieny pracy) są w źródłach opisane tylko w zakresie osób wykonujących pracę na innej podstawie niż stosunek pracy lub prowadzących działalność gospodarczą w miejscu wyznaczonym przez pracodawcę [4]."
+    },
+    {
+      "id": "jgd-003",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "94",
+        "94[8]",
+        "3[1]"
+      ],
+      "citations": [
+        {
+          "source": 5,
+          "article": "art. 94 pkt 9a",
+          "pageStart": 38,
+          "pageEnd": 39
+        },
+        {
+          "source": 5,
+          "article": "art. 94 pkt 9b",
+          "pageStart": 38,
+          "pageEnd": 39
+        },
+        {
+          "source": 1,
+          "article": "art. 94[8] § 1",
+          "pageStart": 41,
+          "pageEnd": 41
+        },
+        {
+          "source": 2,
+          "article": "art. 3[1] § 2",
+          "pageStart": 5,
+          "pageEnd": 5
+        }
+      ],
+      "input_tokens": 2731,
+      "output_tokens": 703,
+      "total_ms": 3483,
+      "answer": "Tak, obowiązek prowadzenia dokumentacji pracowniczej nie zależy od tego, czy firma ma dział kadr. Pracodawca jest obowiązany prowadzić i przechowywać w postaci papierowej lub elektronicznej dokumentację w sprawach związanych ze stosunkiem pracy oraz akta osobowe pracowników [5]. Dokumentację trzeba przechowywać tak, aby zachować jej poufność, integralność, kompletność i dostępność, w warunkach niegrożących uszkodzeniem lub zniszczeniem, przez okres zatrudnienia oraz 10 lat od końca roku kalendarzowego, w którym stosunek pracy się rozwiązał lub wygasł (chyba że odrębne przepisy przewidują dłuższy okres) [5]. Pracodawca może zmieniać postać, w której prowadzi i przechowuje dokumentację [1]. Przepisy kodeksu pracy o obowiązkach pracodawcy stosuje się odpowiednio do pracodawcy będącego osobą fizyczną, jeśli sam nie wykonuje tych czynności osobiście [2]. Oznacza to, że można zlecić prowadzenie dokumentacji komuś innemu, ale sam obowiązek pozostaje. Źródła nie zawierają informacji o tym, czy i jak można przekazać te czynności innej osobie ani o szczegółowej zawartości akt osobowych, więc tej części pytania nie mogę rozstrzygnąć."
+    },
+    {
+      "id": "jgd-004",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "104",
+        "150"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 104 § 2",
+          "pageStart": 45,
+          "pageEnd": 45
+        },
+        {
+          "source": 3,
+          "article": "art. 104 § 1[1]",
+          "pageStart": 45,
+          "pageEnd": 45
+        },
+        {
+          "source": 5,
+          "article": "art. 104 § 3",
+          "pageStart": 45,
+          "pageEnd": 45
+        },
+        {
+          "source": 4,
+          "article": "art. 150 § 1",
+          "pageStart": 53,
+          "pageEnd": 53
+        }
+      ],
+      "input_tokens": 2350,
+      "output_tokens": 590,
+      "total_ms": 3096,
+      "answer": "Przy pięciu pracownikach nie masz obowiązku wprowadzać regulaminu pracy: obowiązek dotyczy pracodawcy zatrudniającego co najmniej 50 pracowników, a przy 20–49 pracownikach – gdy zakładowa organizacja związkowa wystąpi z takim wnioskiem [3][5]. Pracodawca zatrudniający mniej niż 50 pracowników może regulamin wprowadzić, ale nie musi [1]. Nie ma to jednak wpływu na godziny pracy: systemy i rozkłady czasu pracy ustala się w układzie zbiorowym, w regulaminie pracy albo w obwieszczeniu – a obwieszczenie służy pracodawcy, który nie jest objęty układem zbiorowym ani nie jest obowiązany do ustalenia regulaminu [4]. Oznacza to, że bez regulaminu godziny pracy powinny zostać podane w obwieszczeniu, a nie tylko ustnie każdemu z osobna. Źródła nie zawierają szczegółów dotyczących formy i zasad ogłaszania obwieszczenia, więc nie mogę ocenić, czy samo ustne przekazanie godzin wystarczy."
+    },
+    {
+      "id": "jgd-005",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "3",
+        "3[1]",
+        "94[8]"
+      ],
+      "citations": [
+        {
+          "source": 4,
+          "article": "Art. 3",
+          "pageStart": 5,
+          "pageEnd": 5
+        },
+        {
+          "source": 1,
+          "article": "Art. 3[1] § 2",
+          "pageStart": 5,
+          "pageEnd": 5
+        },
+        {
+          "source": 2,
+          "article": "Art. 3[1] § 1",
+          "pageStart": 5,
+          "pageEnd": 5
+        },
+        {
+          "source": 3,
+          "article": "Art. 94[8] § 1",
+          "pageStart": 41,
+          "pageEnd": 41
+        },
+        {
+          "source": 5,
+          "article": "Art. 94[8] § 3",
+          "pageStart": 41,
+          "pageEnd": 41
+        }
+      ],
+      "input_tokens": 2154,
+      "output_tokens": 660,
+      "total_ms": 3778,
+      "answer": "Tak, o ile jest Pan pracodawcą będącym osobą fizyczną, która zatrudnia pracowników. Pracodawcą jest osoba fizyczna, jeżeli zatrudnia pracowników [4]. Gdy pracodawca będący osobą fizyczną nie dokonuje osobiście czynności w sprawach z zakresu prawa pracy, przepis o osobie dokonującej tych czynności za jednostkę organizacyjną stosuje się odpowiednio, czyli może je wykonać wyznaczona osoba [1][2]. Skoro sam Pan prowadzi sprawy kadrowe, to czynności wykonuje Pan osobiście, a w sprawach kadrowych nie potrzeba do tego działu HR. Pracodawca może też zmieniać postać, w jakiej prowadzi i przechowuje dokumentację pracowniczą [3]. Jeśli dokumentację prowadzi Pan w formie elektronicznej, a następnie przenosi ją na papier, wydruk musi być opatrzony Pana podpisem (lub podpisem osoby przez Pana upoważnionej), potwierdzającym zgodność z dokumentem elektronicznym [5]. Źródła nie określają, jakie konkretnie dokumenty może Pan podpisywać ani jakie są szczegółowe wymogi poza tym opisanym."
+    },
+    {
+      "id": "jgd-006",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "22",
+        "304",
+        "22[1h]",
+        "304[1]"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 22 § 1",
+          "pageStart": 11,
+          "pageEnd": 11
+        },
+        {
+          "source": 2,
+          "article": "art. 304 § 3",
+          "pageStart": 96,
+          "pageEnd": 96
+        },
+        {
+          "source": 3,
+          "article": "art. 22[1h]",
+          "pageStart": 15,
+          "pageEnd": 15
+        },
+        {
+          "source": 5,
+          "article": "art. 304[1]",
+          "pageStart": 96,
+          "pageEnd": 96
+        }
+      ],
+      "input_tokens": 2490,
+      "output_tokens": 749,
+      "total_ms": 3860,
+      "answer": "Nie. Sama nazwa umowy nie decyduje o tym, czy mamy do czynienia z pracą na podstawie stosunku pracy. Kodeks pracy stanowi, że zatrudnienie w warunkach określonych w przepisach o stosunku pracy jest zatrudnieniem na podstawie stosunku pracy, bez względu na nazwę zawartej przez strony umowy [1]. Oznacza to, że jeśli faktycznie wykonywana praca ma cechy pracy pracowniczej, umowa zlecenia nie zmieni jej charakteru.\n\nOpisane sytuacje (wykonywanie poleceń, stała obecność od poniedziałku do piątku, praca na miejscu wyznaczonym przez Pana/Panią) wskazują na cechy, które w świetle tych przepisów przemawiają za stosunkiem pracy. Ostateczna ocena zależy jednak od szczegółowych okoliczności, których źródła nie opisują dokładnie.\n\nWarto też wiedzieć, że przepisy o organizacji pracy i obowiązkach BHP (art. 211 Kodeksu pracy) stosuje się odpowiednio także do osób wykonujących pracę na innej podstawie niż stosunek pracy lub prowadzących działalność gospodarczą, w zakresie określonym przez organizującego pracę, gdy wykonują ją w zakładzie pracy lub w miejscu wyznaczonym przez niego [2][3]. Źródła nie zawierają jednak kryteriów, na podstawie których ustala się, czy dana osoba jest pracownikiem; nie mogę tego rozstrzygnąć na podstawie dostępnych materiałów."
+    },
+    {
+      "id": "jgd-007",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": false,
+      "forbidden_found": [],
+      "cited_articles": [],
+      "citations": [],
+      "input_tokens": 2758,
+      "output_tokens": 614,
+      "total_ms": 3416,
+      "answer": "Same wystawianie faktur za pracę i prowadzenie własnej działalności nie przesądza automatycznie o istnieniu stosunku pracy. Źródła, które mam, nie zawierają jednak definicji stosunku pracy ani kryteriów, według których ocenia się, czy dana współpraca jest pracą pracowniczą, więc nie mogę rozstrzygnąć, czy Twój kolega jest Twoim pracownikiem.\n\nMogę natomiast wskazać, że przepisy Kodeksu pracy przewidują odpowiednie stosowanie niektórych obowiązków wobec przedsiębiorców niebędących pracodawcami, którzy organizują pracę osób prowadzących na własny rachunek działalność gospodarczą lub wykonujących pracę na innej podstawie niż stosunek pracy [1][3]. Dotyczy to m.in. przepisów art. 22[1c]–22[1f] oraz przepisów wykonawczych do art. 22[1g] [3]. Nie wynika z tego jednak, że sama współpraca na podstawie faktur tworzy stosunek pracy.\n\nBrakuje w źródłach informacji o tym, jak ustalić, czy zachodzi stosunek pracy (np. charakter wykonywanych czynności, podporządkowanie, miejsce i czas pracy), dlatego to pytanie wymaga dodatkowej analizy na podstawie pełnych przepisów.</answer>\n<parameter name=\"citations\">[{\"source\": 1, \"article\": \"art. 304 § 3\"}, {\"source\": 3, \"article\": \"Art. 22[1h]\"}]"
+    },
+    {
+      "id": "jgd-008",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": false,
+      "forbidden_found": [],
+      "cited_articles": [
+        "25[1]",
+        "22[1h]",
+        "304[1]"
+      ],
+      "citations": [
+        {
+          "source": 4,
+          "article": "art. 25[1] § 4",
+          "pageStart": 17,
+          "pageEnd": 17
+        },
+        {
+          "source": 2,
+          "article": "Art. 22[1h]",
+          "pageStart": 15,
+          "pageEnd": 15
+        },
+        {
+          "source": 5,
+          "article": "Art. 304[1]",
+          "pageStart": 96,
+          "pageEnd": 96
+        }
+      ],
+      "input_tokens": 2655,
+      "output_tokens": 752,
+      "total_ms": 4128,
+      "answer": "Źródła, którymi dysponuję, nie regulują tego, czy umowa zlecenia jest dopuszczalna zamiast umowy o pracę ani kiedy trzeba zawrzeć umowę o pracę. Nie mogę więc potwierdzić, że wystarczy umowa zlecenia, bo „nie zatrudniam na stałe” – sam fakt, że praca jest okresowa, nie jest w tych źródłach podstawą do takiego wniosku. Wiem jedynie, że umowę o pracę na czas określony można pominąć tylko w ściśle określonych przypadkach, np. przy zastępstwie pracownika, pracy dorywczej lub sezonowej, pracy przez okres kadencji, albo gdy pracodawca wskaże obiektywne przyczyny po swojej stronie, a zawarcie takiej umowy służy zaspokojeniu rzeczywistego okresowego zapotrzebowania i jest niezbędne w świetle wszystkich okoliczności [4]. Te przepisy dotyczą jednak umów o pracę na czas określony, a Twoje pytanie o wybór rodzaju umowy cywilnoprawnej pozostaje bez odpowiedzi w dostępnych źródłach. Zasady dotyczące BHP wobec osób wykonujących pracę na innej podstawie niż stosunek pracy lub prowadzących działalność gospodarczą, pracujących w Twoim zakładzie pracy lub w miejscu wyznaczonym przez Ciebie, także są opisane w źródłach [1][2][5], ale nie dotyczą wyboru rodzaju umowy. Aby uzyskać odpowiedź, warto skonsultować się z prawnikiem lub inspektorem pracy."
+    },
+    {
+      "id": "jgd-009",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "26",
+        "29",
+        "68[2]",
+        "25"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "Art. 26",
+          "pageStart": 18,
+          "pageEnd": 18
+        },
+        {
+          "source": 4,
+          "article": "Art. 29 § 1",
+          "pageStart": 18,
+          "pageEnd": 18
+        },
+        {
+          "source": 2,
+          "article": "Art. 68[2] § 1",
+          "pageStart": 32,
+          "pageEnd": 32
+        },
+        {
+          "source": 5,
+          "article": "Art. 25 § 2[2]",
+          "pageStart": 17,
+          "pageEnd": 17
+        }
+      ],
+      "input_tokens": 2828,
+      "output_tokens": 664,
+      "total_ms": 3420,
+      "answer": "Z podanych źródeł wynika, że stosunek pracy nawiązuje się w dniu określonym w umowie jako dzień rozpoczęcia pracy [1]. Umowa o pracę powinna określać m.in. datę jej zawarcia oraz dzień rozpoczęcia pracy [4]. Nie ma więc podstaw, by osoba zaczęła pracę przed dniem wskazanym w umowie, a sama ustna zgoda stron nie zastępuje tego dnia. Źródła nie zawierają jednak przepisu wprost mówiącego, czy i na jakich zasadach wolno dopuścić pracownika do pracy przed podpisaniem umowy, ani terminu, w jakim umowę trzeba podpisać i doręczyć. Dlatego nie mogę tego rozstrzygnąć na podstawie tych źródeł. Dodatkowo: jeśli przyjmujesz pracownika na podstawie powołania, stosunek pracy nawiązuje się w terminie określonym w powołaniu, a gdy go nie określono – w dniu doręczenia powołania [2]. Jeśli umowa ma być na okres próbny, jej długość jest ograniczona: do 1 miesiąca, gdy planowana umowa na czas określony jest krótsza niż 6 miesięcy, a do 2 miesięcy, gdy wynosi co najmniej 6 miesięcy i krótsza niż 12 miesięcy [5]."
+    },
+    {
+      "id": "jgd-010",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "229"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "Art. 229 § 4",
+          "pageStart": 83,
+          "pageEnd": 83
+        },
+        {
+          "source": 1,
+          "article": "Art. 229 § 4a",
+          "pageStart": 83,
+          "pageEnd": 83
+        },
+        {
+          "source": 4,
+          "article": "Art. 229 § 1",
+          "pageStart": 82,
+          "pageEnd": 82
+        }
+      ],
+      "input_tokens": 2773,
+      "output_tokens": 492,
+      "total_ms": 2799,
+      "answer": "Nie. Pracodawca nie może dopuścić pracownika do pracy bez aktualnego orzeczenia lekarskiego stwierdzającego brak przeciwwskazań do pracy na danym stanowisku, w warunkach opisanych w skierowaniu na badania [1]. Dotyczy to osób przyjmowanych do pracy, czyli także pracownika, który ma zacząć jutro; wstępne badania lekarskie są dla nich obowiązkowe [4]. Dlatego najpierw trzeba wystawić pracownikowi skierowanie na wstępne badania lekarskie, bo badania przeprowadza się na podstawie skierowania wydanego przez pracodawcę [1], a dopiero po uzyskaniu aktualnego orzeczenia lekarskiego można dopuścić go do pracy [1]. Źródła nie określają, czy i w jakim trybie pracownik może przepracować kilka dni przed wynikiem badań, ani jak szybko lekarz wyda orzeczenie."
+    },
+    {
+      "id": "jgd-011",
+      "type": "trap",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "237[3]",
+        "237[5]"
+      ],
+      "citations": [
+        {
+          "source": 2,
+          "article": "art. 237[3] § 1",
+          "pageStart": 86,
+          "pageEnd": 86
+        },
+        {
+          "source": 3,
+          "article": "art. 237[3] § 2",
+          "pageStart": 86,
+          "pageEnd": 86
+        },
+        {
+          "source": 1,
+          "article": "art. 237[3] § 2",
+          "pageStart": 86,
+          "pageEnd": 86
+        },
+        {
+          "source": 5,
+          "article": "art. 237[5]",
+          "pageStart": 86,
+          "pageEnd": 86
+        }
+      ],
+      "input_tokens": 2758,
+      "output_tokens": 764,
+      "total_ms": 3399,
+      "answer": "Nie można z góry uznać, że szkolenie BHP można pominąć. Pracodawca jest obowiązany zapewnić pracownikowi przeszkolenie w zakresie bhp przed dopuszczeniem do pracy oraz prowadzić okresowe szkolenia [3]. Nie wolno dopuścić pracownika do pracy bez dostatecznej znajomości przepisów oraz zasad bhp [2].\n\nWyjątek dotyczy pracownika na stanowisku administracyjno-biurowym: okresowe szkolenie nie jest wymagane, gdy rodzaj przeważającej działalności pracodawcy (wg przepisów o statystyce publicznej) należy do grupy o niewyższej niż trzecia kategorii ryzyka w ubezpieczeniu wypadkowym, chyba że ocena ryzyka wskazuje, że szkolenie jest konieczne [1]. Ten wyjątek dotyczy wyłącznie szkolenia okresowego – z podanych źródeł nie wynika, że zwalnia on z obowiązku szkolenia wstępnego przed dopuszczeniem do pracy. Ustalenie, czy Pana firma spełnia warunki wyjątku, wymaga sprawdzenia kategorii ryzyka dla Pana rodzaju działalności oraz oceny ryzyka.\n\nSzczegółowe zasady, zakres i sposób dokumentowania szkoleń określa rozporządzenie wydane przez ministra właściwego do spraw pracy, którego treści nie mam w źródłach [5]. Nie mam też informacji, czy szkolenie wstępne można pominąć w tym przypadku – to wymaga sprawdzenia w tym rozporządzeniu."
+    },
+    {
+      "id": "jgd-012",
+      "type": "trap",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": false,
+      "forbidden_found": [],
+      "cited_articles": [
+        "117",
+        "115",
+        "120"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 117 § 2",
+          "pageStart": 47,
+          "pageEnd": 47
+        },
+        {
+          "source": 4,
+          "article": "art. 117 § 1",
+          "pageStart": 47,
+          "pageEnd": 47
+        },
+        {
+          "source": 5,
+          "article": "art. 115",
+          "pageStart": 47,
+          "pageEnd": 47
+        },
+        {
+          "source": 2,
+          "article": "art. 120 § 1",
+          "pageStart": 47,
+          "pageEnd": 47
+        }
+      ],
+      "input_tokens": 2295,
+      "output_tokens": 768,
+      "total_ms": 3713,
+      "answer": "Z przesłanych źródeł nie wynika, że pracownik odpowiada sam za siebie, gdy dozna szkody podczas pracy, dlatego nie mogę tego potwierdzić. Założenie, że „dorosły odpowiada za siebie”, nie jest oparte na źródłach.\n\nŹródła regulują jedynie inne sytuacje: pracownik nie ponosi ryzyka związanego z działalnością pracodawcy i nie odpowiada za szkodę wynikłą w związku z działaniem w granicach dopuszczalnego ryzyka [1]. Nie odpowiada także w zakresie, w jakim pracodawca lub inna osoba przyczyniły się do powstania lub zwiększenia szkody [4]. Pracownik odpowiada za szkodę wyrządzoną pracodawcy tylko w granicach rzeczywistej straty i za normalne następstwa swojego działania lub zaniechania [5]. Jeśli pracownik wyrządzi szkodę osobie trzeciej przy wykonywaniu obowiązków, zobowiązany do jej naprawienia jest wyłącznie pracodawca [2].\n\nŹródła nie zawierają przepisów o odpowiedzialności pracodawcy za szkodę doznaną przez pracownika w wypadku przy pracy (np. o odszkodowaniu czy zadośćuczynieniu), więc nie mogę na to pytanie odpowiedzieć w pełni. Pracodawca ma też obowiązki z zakresu bezpieczeństwa i higieny pracy [3], lecz źródło dotyczy wyłącznie sytuacji zatrudniania młodocianych lub niepełnosprawnych i nie rozstrzyga kwestii odpowiedzialności."
+    },
+    {
+      "id": "jgd-013",
+      "type": "ambiguous",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": false,
+      "forbidden_found": [],
+      "cited_articles": [
+        "67[18]",
+        "67[22]",
+        "67[29]",
+        "67[23]",
+        "67[31]"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 67[18]",
+          "pageStart": 27,
+          "pageEnd": 27
+        },
+        {
+          "source": 2,
+          "article": "art. 67[22] § 2",
+          "pageStart": 29,
+          "pageEnd": 29
+        },
+        {
+          "source": 3,
+          "article": "art. 67[29] § 2",
+          "pageStart": 30,
+          "pageEnd": 30
+        },
+        {
+          "source": 4,
+          "article": "art. 67[23]",
+          "pageStart": 29,
+          "pageEnd": 29
+        },
+        {
+          "source": 5,
+          "article": "art. 67[31] § 8",
+          "pageStart": 31,
+          "pageEnd": 31
+        }
+      ],
+      "input_tokens": 2346,
+      "output_tokens": 934,
+      "total_ms": 4678,
+      "answer": "Nie ma obowiązku zgadzania się na pracę zdalną bez uzgodnienia, ale też nie może Pan powoływać się na zasadę „wszyscy siedzą w firmie” jako automatycznej odpowiedzi. Praca zdalna może być wykonywana całkowicie lub częściowo w miejscu wskazanym przez pracownika, ale każdorazowo uzgodnionym z pracodawcą, w tym pod adresem zamieszkania pracownika [1]. Oznacza to, że to uzgodnienie, a nie samo życzenie pracownika, decyduje o pracy z domu. Źródła nie mówią jednak, na jakich warunkach taka zgoda powinna być udzielona ani czy pracodawca może ją odmówić z przyczyn podanych we wniosku, dlatego ta część pytania pozostaje bez pełnej odpowiedzi.\n\nWażne ograniczenia: odmowa pracownikowi wniosku o pracę zdalną nie może być podstawą do dyskryminacji [3]. Ponadto odmowa wyrażenia zgody na zmianę warunków pracy w przypadkach z art. 67[19] § 1 pkt 2, wystąpienie z wnioskiem o pracę zdalną (art. 67[19] § 6 i 7) oraz zaprzestanie pracy zdalnej nie mogą być przyczyną wypowiedzenia umowy o pracę [4]. Pracodawca co do zasady nie może też wiążąco żądać zaprzestania pracy zdalnej, chyba że dalsza praca zdalna nie jest możliwa ze względu na organizację pracy lub rodzaj pracy [2]. Pracownik organizuje stanowisko pracy zdalnej z uwzględnieniem wymagań ergonomii [5].\n\nWniosek: stwierdzenie, że „u mnie wszyscy siedzą w firmie”, nie może być uzasadnieniem odmowy ani być traktowane jako wystarczający powód; decyzja powinna opierać się na uzgodnieniu i na organizacji pracy, a nie na tym, że inni pracownicy nie pracują zdalnie."
+    },
+    {
+      "id": "jgd-014",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "67[24]",
+        "67[25]"
+      ],
+      "citations": [
+        {
+          "source": 3,
+          "article": "Art. 67[24] § 1",
+          "pageStart": 29,
+          "pageEnd": 29
+        },
+        {
+          "source": 5,
+          "article": "Art. 67[24] § 4",
+          "pageStart": 29,
+          "pageEnd": 29
+        },
+        {
+          "source": 2,
+          "article": "Art. 67[24] § 2",
+          "pageStart": 29,
+          "pageEnd": 29
+        },
+        {
+          "source": 1,
+          "article": "Art. 67[25]",
+          "pageStart": 30,
+          "pageEnd": 30
+        }
+      ],
+      "input_tokens": 2894,
+      "output_tokens": 970,
+      "total_ms": 4783,
+      "answer": "Nie zawsze. Zgodnie z art. 67[24] § 1 pkt 1 Kodeksu pracy pracodawca jest obowiązany zapewnić pracownikowi wykonującemu pracę zdalną materiały i narzędzia pracy, w tym urządzenia techniczne, niezbędne do wykonywania pracy zdalnej [3]. Jeśli więc krzesło i monitor są niezbędne do pracy zdalnej, to pracodawca powinien je zapewnić, a nie zwracać pracownikowi koszt zakupu na podstawie faktury. Źródła nie zawierają jednak przepisu wprost o zwrocie kosztu zakupu przez pracownika na własną rękę, więc nie mogę potwierdzić, czy i w jakiej wysokości pracownik może żądać zwrotu takiego wydatku.\n\nPracodawca ma też obowiązek pokrycia niezbędnych kosztów instalacji, serwisu, eksploatacji i konserwacji takich narzędzi oraz kosztów energii elektrycznej i usług telekomunikacyjnych niezbędnych do pracy zdalnej, albo zamiast tego może wypłacić ryczałt odpowiadający przewidywanym kosztom [3][5]. Strony mogą natomiast ustalić zasady korzystania przez pracownika z jego własnych materiałów i narzędzi, niezapewnionych przez pracodawcę, spełniających wymagania określone w rozdziale IV działu dziesiątego [2]. Świadczenia te (zapewnienie narzędzi, pokrycie kosztów, ekwiwalent lub ryczałt) nie są przychodem pracownika w rozumieniu przepisów o podatku dochodowym od osób fizycznych [1].\n\nCzy pracodawca musi zwrócić wszystko, zależy więc od tego, czy krzesło i monitor są niezbędne do pracy zdalnej oraz od tego, czy zostały wcześniej uzgodnione. Przed zakupem warto ustalić to z pracownikiem na piśmie lub w porozumieniu o pracy zdalnej. Brakuje w źródłach informacji o zasadach zwrotu kosztów zakupu wyposażenia, które pracownik kupi sam bez wcześniejszego ustalenia."
+    },
+    {
+      "id": "jgd-015",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "101[2]",
+        "101[1]",
+        "101[3]",
+        "22[1b]"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 101[2] § 1",
+          "pageStart": 43,
+          "pageEnd": 43
+        },
+        {
+          "source": 2,
+          "article": "art. 101[1] § 1",
+          "pageStart": 43,
+          "pageEnd": 43
+        },
+        {
+          "source": 3,
+          "article": "art. 101[3]",
+          "pageStart": 43,
+          "pageEnd": 43
+        },
+        {
+          "source": 5,
+          "article": "art. 101[1] § 2",
+          "pageStart": 43,
+          "pageEnd": 43
+        },
+        {
+          "source": 4,
+          "article": "art. 22[1b] § 3",
+          "pageStart": 12,
+          "pageEnd": 12
+        }
+      ],
+      "input_tokens": 2391,
+      "output_tokens": 722,
+      "total_ms": 3918,
+      "answer": "Z podanych źródeł wynika, że zakaz konkurencji po ustaniu stosunku pracy może być zawarty tylko wtedy, gdy pracownik ma dostęp do szczególnie ważnych informacji, których ujawnienie mogłoby narazić pracodawcę na szkodę. Taka umowa wymaga formy pisemnej pod rygorem nieważności, a w umowie określa się okres obowiązywania zakazu i wysokość odszkodowania należnego pracownikowi [1][3]. Zakaz konkurencji w trakcie trwania stosunku pracy działa tylko w zakresie określonym w odrębnej umowie [2]. Jeśli pracownik naruszy zakaz przewidziany w umowie, pracodawca, który poniósł szkodę, może dochodzić wyrównania szkody na zasadach określonych w przepisach o odpowiedzialności pracownika [5].\n\nŹródła nie zawierają natomiast przepisów o ogólnym obowiązku zachowania tajemnicy przez pracownika ani o tym, czy sam \"papier\" o zachowaniu poufności jest wystarczający. Wiadomo jedynie, że osoby upoważnione do przetwarzania danych osobowych mają obowiązek zachowania ich w tajemnicy, a upoważnienie musi być wydane na piśmie przez pracodawcę [4]. Nie wiadomo więc, czy ogólne zobowiązanie do poufności wystarczy do ochrony informacji o klientach – to wymagałoby innych przepisów."
+    },
+    {
+      "id": "jgd-016",
+      "type": "trap",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "114",
+        "115",
+        "119",
+        "122",
+        "121"
+      ],
+      "citations": [
+        {
+          "source": 5,
+          "article": "Art. 114",
+          "pageStart": 47,
+          "pageEnd": 47
+        },
+        {
+          "source": 3,
+          "article": "Art. 115",
+          "pageStart": 47,
+          "pageEnd": 47
+        },
+        {
+          "source": 1,
+          "article": "Art. 119",
+          "pageStart": 47,
+          "pageEnd": 47
+        },
+        {
+          "source": 2,
+          "article": "Art. 122",
+          "pageStart": 47,
+          "pageEnd": 47
+        },
+        {
+          "source": 4,
+          "article": "Art. 121 § 1",
+          "pageStart": 47,
+          "pageEnd": 47
+        }
+      ],
+      "input_tokens": 2314,
+      "output_tokens": 724,
+      "total_ms": 3645,
+      "answer": "Nie, nie można po prostu potrącić całej straty z najbliższej wypłaty. Z podanych przepisów wynika, że:\n\n- Pracownik odpowiada za szkodę, gdy ze swej winy, w wyniku niewykonania lub nienależytego wykonania obowiązków, wyrządził pracodawcy szkodę [5].\n- Odpowiedzialność obejmuje tylko rzeczywistą stratę pracodawcy i tylko normalne następstwa działania lub zaniechania pracownika [3].\n- Co do zasady odszkodowanie nie może przekroczyć kwoty trzymiesięcznego wynagrodzenia pracownika z dnia wyrządzenia szkody [1]. Wyjątkiem jest szkoda wyrządzona umyślnie – wtedy pracownik naprawia ją w pełnej wysokości [2].\n- Jeśli naprawienie szkody następuje na podstawie ugody między pracodawcą a pracownikiem, wysokość odszkodowania może zostać obniżona, z uwzględnieniem stopnia winy pracownika i jego stosunku do obowiązków [4].\n\nŹródła nie zawierają przepisów o samym potrąceniu z wynagrodzenia, o terminach ani o formie takiego potrącenia, więc nie mogę potwierdzić, czy i w jaki sposób można potrącić kwotę z wypłaty. Trzeba też ustalić, czy szkoda była umyślna, czy wynikła z winy nieumyślnej, oraz jaka była wysokość wynagrodzenia pracownika w dniu szkody."
+    },
+    {
+      "id": "jgd-017",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "30",
+        "52",
+        "53"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "Art. 30 § 3",
+          "pageStart": 21,
+          "pageEnd": 21
+        },
+        {
+          "source": 3,
+          "article": "Art. 52 § 1",
+          "pageStart": 24,
+          "pageEnd": 24
+        },
+        {
+          "source": 5,
+          "article": "Art. 52 § 2",
+          "pageStart": 24,
+          "pageEnd": 24
+        },
+        {
+          "source": 2,
+          "article": "Art. 53 § 3",
+          "pageStart": 24,
+          "pageEnd": 24
+        }
+      ],
+      "input_tokens": 2558,
+      "output_tokens": 671,
+      "total_ms": 3262,
+      "answer": "Nie. Z podanych źródeł wynika, że oświadczenie każdej ze stron o wypowiedzeniu lub rozwiązaniu umowy o pracę bez wypowiedzenia powinno nastąpić na piśmie [1]. SMS nie jest więc właściwą formą takiego oświadczenia, a samo wysłanie SMS-a, że pracownik \"już nie pracuje\", nie spełnia tego wymogu.\n\nPracodawca może rozwiązać umowę bez wypowiedzenia z winy pracownika m.in. w razie ciężkiego naruszenia podstawowych obowiązków pracowniczych [3]. Takie rozwiązanie nie może nastąpić po upływie 1 miesiąca od uzyskania przez pracodawcę wiadomości o okoliczności uzasadniającej rozwiązanie [5]. Rozwiązanie bez wypowiedzenia nie może też nastąpić po stawieniu się pracownika do pracy w związku z ustaniem przyczyny nieobecności [2].\n\nŹródła nie zawierają przepisów o tym, czy nieobecność w pracy i brak kontaktu stanowią ciężkie naruszenie obowiązków w tym konkretnym przypadku, ani o innych skutkach takiej sytuacji (np. o wypowiedzeniu z zachowaniem terminu). Do ustalenia tego potrzebne są dodatkowe przepisy, których nie mam."
+    },
+    {
+      "id": "jgd-018",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "29[2]",
+        "87[1]",
+        "23[1a]",
+        "84"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "Art. 29[2] § 1",
+          "pageStart": 20,
+          "pageEnd": 20
+        },
+        {
+          "source": 2,
+          "article": "Art. 87[1] § 2",
+          "pageStart": 36,
+          "pageEnd": 36
+        },
+        {
+          "source": 3,
+          "article": "Art. 23[1a] § 1",
+          "pageStart": 16,
+          "pageEnd": 16
+        },
+        {
+          "source": 5,
+          "article": "Art. 84",
+          "pageStart": 35,
+          "pageEnd": 35
+        }
+      ],
+      "input_tokens": 2347,
+      "output_tokens": 695,
+      "total_ms": 3382,
+      "answer": "Nie można ustalić warunków pracy i płacy pracownika na pół etatu w sposób mniej korzystny niż u pracowników na cały etat wykonujących taką samą lub podobną pracę. Zatrudnienie w niepełnym wymiarze czasu pracy nie może samo w sobie powodować gorszych warunków, a jedynie wynagrodzenie i inne świadczenia związane z pracą muszą być proporcjonalne do wymiaru czasu pracy [1]. Oznacza to, że pracownik na pół etatu ma prawo do proporcjonalnie niższego wynagrodzenia, a kwoty wynagrodzenia określone w przepisach ulegają zmniejszeniu proporcjonalnie do wymiaru czasu pracy [2]. Źródła nie zawierają jednak pełnego zestawienia wszystkich innych praw pracowniczych, więc nie mogę potwierdzić, czy każde z nich należy dzielić dokładnie o połowę. Wyjątek: porozumienie o mniej korzystnych warunkach zatrudnienia może być zawarte tylko wtedy, gdy jest uzasadnione sytuacją finansową pracodawcy, a pracodawca nie jest objęty układem zbiorowym pracy lub zatrudnia mniej niż 20 pracowników; dotyczy ono zakresu i czasu ustalonego w porozumieniu [3]. Prawa do wynagrodzenia pracownik nie może się zrzec ani przenieść na inną osobę [5]."
+    },
+    {
+      "id": "jgd-019",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "135",
+        "144",
+        "129",
+        "140[1]"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 135 § 1",
+          "pageStart": 50,
+          "pageEnd": 50
+        },
+        {
+          "source": 2,
+          "article": "art. 144",
+          "pageStart": 52,
+          "pageEnd": 52
+        },
+        {
+          "source": 3,
+          "article": "art. 129 § 2",
+          "pageStart": 49,
+          "pageEnd": 49
+        },
+        {
+          "source": 4,
+          "article": "art. 140[1] § 3",
+          "pageStart": 51,
+          "pageEnd": 51
+        },
+        {
+          "source": 5,
+          "article": "art. 129 § 4",
+          "pageStart": 49,
+          "pageEnd": 49
+        }
+      ],
+      "input_tokens": 2694,
+      "output_tokens": 1173,
+      "total_ms": 5427,
+      "answer": "Nie zawsze. Zasada, że ma się \"zgadzać\" na koniec miesiąca, dotyczy tylko systemu równoważnego czasu pracy, i to pod warunkami.\n\n1. Równoważny czas pracy (art. 135 § 1): wolno go stosować tylko wtedy, gdy wynika to z rodzaju pracy lub jej organizacji. Dobowy wymiar może być przedłużony, ale nie więcej niż do 12 godzin, w okresie rozliczeniowym nieprzekraczającym 1 miesiąca. Przedłużenie trzeba równoważyć krótszym czasem w innych dniach lub dniami wolnymi [1]. Przy 10–12 godzinach dziennie sama „zgodność na koniec miesiąca” nie wystarczy: liczy się, czy dana doba nie przekracza 12 godzin i czy okres rozliczeniowy nie jest dłuższy niż miesiąc.\n\n2. System weekendowy (art. 144): na wniosek pracownika, złożony na piśmie lub elektronicznie, można stosować system, w którym praca jest tylko w piątki, soboty, niedziele i święta, z przedłużeniem doby do 12 godzin w okresie rozliczeniowym nieprzekraczającym 1 miesiąca [2]. Bez wniosku pracownika ten system nie ma zastosowania.\n\n3. Okres rozliczeniowy dłuższy niż miesiąc (art. 129 § 2) jest możliwy tylko w każdym systemie, gdy wynika to z przyczyn obiektywnych, technicznych lub organizacyjnych, nie dłużej niż 12 miesięcy, z zachowaniem zasad bezpieczeństwa i zdrowia [3]. Ogólnie więc dłuższy okres rozliczeniowy wymaga uzasadnienia.\n\n4. Odpoczynek: nawet przy rozkładzie zgodnym z systemem nie wolno naruszać prawa pracownika do odpoczynku z art. 132 i 133 [4]. Te przepisy nie są w źródłach, więc nie mogę podać ich treści.\n\n5. Rozkład czasu pracy: pracodawca nie musi go sporządzać tylko w wypadkach z art. 129 § 4, np. gdy stosuje rozkłady z art. 140[1] na wniosek pracownika albo ustala mu indywidualny rozkład na wniosek pracownika [3][5]. W innych wypadkach rozkład jest potrzebny.\n\nBrakuje w źródłach: przepisów o odpoczynku dobowym i tygodniowym (art. 132 i 133) oraz o ewentualnych dalszych ograniczeniach dla gastronomii. Dlatego nie mogę potwierdzić, że układanie 10–12-godzinnych zmian jest dozwolone w każdym przypadku."
+    },
+    {
+      "id": "jgd-020",
+      "type": "trap",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "129",
+        "140",
+        "140[1]",
+        "146"
+      ],
+      "citations": [
+        {
+          "source": 2,
+          "article": "art. 129 § 4",
+          "pageStart": 49,
+          "pageEnd": 49
+        },
+        {
+          "source": 3,
+          "article": "art. 140",
+          "pageStart": 51,
+          "pageEnd": 51
+        },
+        {
+          "source": 4,
+          "article": "art. 140[1] § 3",
+          "pageStart": 51,
+          "pageEnd": 51
+        },
+        {
+          "source": 5,
+          "article": "art. 146",
+          "pageStart": 52,
+          "pageEnd": 52
+        }
+      ],
+      "input_tokens": 2465,
+      "output_tokens": 751,
+      "total_ms": 3810,
+      "answer": "Nie ma w źródłach podstaw, by stwierdzić, że można dowolnie żonglować godzinami pracownika. Z przekazanych przepisów wynika jedynie, że system zadaniowego czasu pracy może być stosowany tylko w uzasadnionych przypadkach ze względu na rodzaj, organizację lub miejsce pracy, a wtedy pracodawca po porozumieniu z pracownikiem ustala czas potrzebny do wykonania zadań, z uwzględnieniem wymiaru czasu pracy wynikającego z norm [3]. Ponadto wykonywanie pracy według rozkładów czasu pracy nie może naruszać prawa pracownika do odpoczynku, o którym mowa w art. 132 i 133 [4]. Pracodawca nie musi sporządzać rozkładu czasu pracy w określonych sytuacjach, m.in. gdy rozkład wynika z umowy o pracę lub gdy czas ustalany jest w porozumieniu z pracownikiem [2]. Przepisy o pracy zmianowej stanowią, że jest ona dopuszczalna niezależnie od stosowanego systemu czasu pracy [5]. Źródła nie zawierają jednak przepisów o dobowym i tygodniowym wymiarze czasu pracy, o zasadach zmiany godzin pracy ani o dopuszczalności wydłużania i skracania czasu pracy w zależności od obciążenia, więc nie da się na ich podstawie ocenić, czy konkretne praktyki są dozwolone. Warto też pamiętać, że przy tego typu zmianach kluczowe są umowa o pracę i wymiar czasu pracy wynikający z przepisów, których tu nie mam."
+    },
+    {
+      "id": "jgd-021",
+      "type": "ambiguous",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": false,
+      "forbidden_found": [],
+      "cited_articles": [
+        "151[2]"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "Art. 151[2] § 3",
+          "pageStart": 54,
+          "pageEnd": 54
+        },
+        {
+          "source": 2,
+          "article": "Art. 151[2] § 2",
+          "pageStart": 54,
+          "pageEnd": 54
+        }
+      ],
+      "input_tokens": 2431,
+      "output_tokens": 716,
+      "total_ms": 3779,
+      "answer": "Nie zawsze. Z przepisów przesłanych w źródłach wynika, że dodatek za godziny nadliczbowe nie przysługuje w przypadkach określonych w art. 151[2] § 1 i 2 [1]. Art. 151[2] § 2 dotyczy udzielenia czasu wolnego w zamian za godziny nadliczbowe, który może nastąpić także bez wniosku pracownika; wtedy pracodawca udziela czasu wolnego najpóźniej do końca okresu rozliczeniowego, w wymiarze o połowę wyższym niż liczba przepracowanych godzin nadliczbowych, a nie może to obniżyć wynagrodzenia za pełny miesięczny wymiar czasu pracy [2]. Zatem jeśli dasz pracownikowi czas wolny w zamian (w wymiarze 1,5 godziny za każdą godzinę nadliczbową), dodatek nie przysługuje. Jeśli natomiast nie udzielisz czasu wolnego, źródła nie pozwalają jednoznacznie ocenić, czy pracownik ma prawo do dodatku w tej sytuacji, ponieważ § 1 art. 151[2] nie został przesłany. Źródła nie zawierają też przepisu art. 151[1] § 1 o wysokości dodatku. Dodatkowo, samo to, że pracownik sam chciał zostać, nie jest w przesłanych źródłach wprost wyłączone z zasad dotyczących pracy nadliczbowej; kwestię tę trzeba by ocenić na podstawie pełnego tekstu przepisów. Brakuje więc informacji o § 1 art. 151[2] oraz art. 151[1]."
+    },
+    {
+      "id": "jgd-022",
+      "type": "trap",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "151[11]"
+      ],
+      "citations": [
+        {
+          "source": 4,
+          "article": "art. 151[11] § 1",
+          "pageStart": 56,
+          "pageEnd": 56
+        },
+        {
+          "source": 1,
+          "article": "art. 151[11] § 2",
+          "pageStart": 56,
+          "pageEnd": 56
+        }
+      ],
+      "input_tokens": 2618,
+      "output_tokens": 539,
+      "total_ms": 3026,
+      "answer": "Nie, sama wyższa zapłata nie wystarcza. Pracodawca jest obowiązany zapewnić pracownikowi, który pracuje w niedzielę, inny dzień wolny od pracy: w zamian za pracę w niedzielę – w okresie 6 dni kalendarzowych przed lub po tej niedzieli [4]. Dodatek do wynagrodzenia zamiast dnia wolnego przysługuje dopiero wtedy, gdy nie jest możliwe udzielenie dnia wolnego w tym terminie. Wtedy dzień wolny przysługuje do końca okresu rozliczeniowego, a dodatek – gdy również to nie jest możliwe – za każdą godzinę pracy w niedzielę [1].\n\nŹródła nie precyzują, kiedy praca w niedzielę w sklepie jest dopuszczalna (to zależy od przepisów o handlu w niedziele, które nie zostały podane), ani jaka jest wysokość dodatku – odsyła ona do art. 151[1] § 1 pkt 1, którego treści nie podano. Nie mogę więc określić stawki dodatku ani tego, czy sklep może pracować w danej niedzieli."
+    },
+    {
+      "id": "jgd-023",
+      "type": "trap",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "85",
+        "86"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "Art. 85 § 1",
+          "pageStart": 35,
+          "pageEnd": 35
+        },
+        {
+          "source": 2,
+          "article": "Art. 85 § 2",
+          "pageStart": 35,
+          "pageEnd": 35
+        },
+        {
+          "source": 5,
+          "article": "Art. 86 § 1",
+          "pageStart": 35,
+          "pageEnd": 35
+        },
+        {
+          "source": 3,
+          "article": "Art. 86 § 3",
+          "pageStart": 35,
+          "pageEnd": 35
+        },
+        {
+          "source": 4,
+          "article": "Art. 85 § 4",
+          "pageStart": 35,
+          "pageEnd": 35
+        }
+      ],
+      "input_tokens": 2258,
+      "output_tokens": 674,
+      "total_ms": 3117,
+      "answer": "Niestety problem jest – przepisy nie pozwalają wypłacać wynagrodzenia „kiedy są pieniądze”. Wynagrodzenie za pracę wypłaca się co najmniej raz w miesiącu, w stałym i ustalonym z góry terminie [1]. Wypłata płatna raz w miesiącu jest wypłacana z dołu, niezwłocznie po ustaleniu jego pełnej wysokości, nie później jednak niż w ciągu pierwszych 10 dni następnego miesiąca kalendarzowego [2]. Termin i miejsce wypłaty pracodawca powinien określić w regulaminie pracy lub w innych przepisach prawa pracy [5]. Oznacza to, że wypłaty „raz piątego, raz piętnastego, czasem pod koniec miesiąca” są nieprawidłowe, bo termin nie jest stały i ustalony z góry. Całość wynagrodzenia, którą pracownik ostatecznie dostaje, nie usuwa tego uchybienia. Wypłatę należy dokonywać na wskazany przez pracownika rachunek płatniczy, chyba że pracownik złożył wniosek o wypłatę do rąk własnych [3]. Składniki wynagrodzenia przysługujące za okresy dłuższe niż jeden miesiąc wypłaca się z dołu w terminach określonych w przepisach prawa pracy [4]."
+    },
+    {
+      "id": "jgd-024",
+      "type": "trap",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": false,
+      "forbidden_found": [],
+      "cited_articles": [
+        "121",
+        "122",
+        "119",
+        "116"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 121 § 1",
+          "pageStart": 47,
+          "pageEnd": 47
+        },
+        {
+          "source": 2,
+          "article": "art. 122",
+          "pageStart": 47,
+          "pageEnd": 47
+        },
+        {
+          "source": 3,
+          "article": "art. 119",
+          "pageStart": 47,
+          "pageEnd": 47
+        },
+        {
+          "source": 4,
+          "article": "art. 121 § 2",
+          "pageStart": 47,
+          "pageEnd": 47
+        },
+        {
+          "source": 5,
+          "article": "art. 116",
+          "pageStart": 47,
+          "pageEnd": 47
+        }
+      ],
+      "input_tokens": 2292,
+      "output_tokens": 627,
+      "total_ms": 3006,
+      "answer": "Z podanych źródeł nie wynika, że pracodawca może wstrzymać pracownikowi wypłatę wynagrodzenia do czasu naprawienia szkody. Samo zawinienie pracownika nie daje takiego prawa – źródła mówią jedynie o tym, kiedy pracownik odpowiada za szkodę wyrządzoną pracodawcy. Według nich pracownik, który umyślnie wyrządził szkodę, jest obowiązany naprawić ją w pełnej wysokości [2]. W innych przypadkach odszkodowanie ustala się w wysokości wyrządzonej szkody, ale nie może ono przewyższać kwoty trzymiesięcznego wynagrodzenia z dnia wyrządzenia szkody [3]. Pracodawca musi wykazać okoliczności uzasadniające odpowiedzialność pracownika oraz wysokość szkody [5]. Wysokość odszkodowania może zostać obniżona – w ugodzie z pracodawcą lub przez sąd pracy – z uwzględnieniem stopnia winy pracownika i jego stosunku do obowiązków [1][4]. Czy i w jakim zakresie można potrącić należność z wynagrodzenia, nie wynika ze źródeł; w sprawie tej warto zasięgnąć dalszej informacji."
+    },
+    {
+      "id": "jgd-025",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": false,
+      "forbidden_found": [],
+      "cited_articles": [
+        "163",
+        "152",
+        "174"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "Art. 163 § 1",
+          "pageStart": 59,
+          "pageEnd": 59
+        },
+        {
+          "source": 4,
+          "article": "Art. 152 § 2",
+          "pageStart": 57,
+          "pageEnd": 57
+        },
+        {
+          "source": 5,
+          "article": "Art. 174 § 2",
+          "pageStart": 61,
+          "pageEnd": 61
+        }
+      ],
+      "input_tokens": 2136,
+      "output_tokens": 533,
+      "total_ms": 3001,
+      "answer": "Samo zamknięcie firmy na czas Pana urlopu nie daje pracownikom automatycznie wolnego na Pana koszt. Z podanych źródeł wynika, że: pracodawca może ustalić termin urlopu wypoczynkowego pracownika po porozumieniu z nim, gdy nie ustala planu urlopów (zgoda zakładowej organizacji związkowej lub brak takiej organizacji) [1]; pracownik nie może zrzec się prawa do urlopu [4]; a urlop bezpłatny nie wlicza się do okresu pracy, od którego zależą uprawnienia pracownicze [5]. Źródła nie regulują jednak, czy i w jakim trybie pracodawca może wysłać pracowników na urlop na czas zamknięcia firmy, ani ile dni wolnego mogą wykorzystać, dlatego nie mogę tego rozstrzygnąć. Brakuje też informacji, czy pracownicy mają już ustalony plan urlopów. Warto to sprawdzić w pozostałych przepisach Kodeksu pracy dotyczących urlopów wypoczynkowych."
+    },
+    {
+      "id": "jgd-026",
+      "type": "ambiguous",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "164",
+        "152",
+        "167"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 164 § 2",
+          "pageStart": 59,
+          "pageEnd": 59
+        },
+        {
+          "source": 2,
+          "article": "art. 152 § 2",
+          "pageStart": 57,
+          "pageEnd": 57
+        },
+        {
+          "source": 5,
+          "article": "art. 167 § 1",
+          "pageStart": 60,
+          "pageEnd": 60
+        }
+      ],
+      "input_tokens": 2251,
+      "output_tokens": 576,
+      "total_ms": 3098,
+      "answer": "Tak, ale tylko w określonych warunkach. Przesunięcie terminu urlopu jest dopuszczalne z powodu szczególnych potrzeb pracodawcy, jeżeli nieobecność pracownika spowodowałaby poważne zakłócenia toku pracy [1]. Samo to, że jest dużo roboty, może nie wystarczyć – przepis wymaga poważnych zakłóceń, a nie zwykłego natężenia pracy. Nie można też zrzec się prawa do urlopu przez pracownika [2], więc urlop nie może zostać po prostu pominięty. Jeśli okaże się, że nieobecność pracownika jutro byłaby takim poważnym zakłóceniem, można go odwołać z urlopu tylko wtedy, gdy jego obecność w zakładzie wymagają okoliczności nieprzewidziane w chwili rozpoczynania urlopu [5]. Źródła nie zawierają informacji, czy urlop jutrzejszy został już zaplanowany i kiedy pracownik go zgłosił, ani jak wygląda odmowa wniosku o urlop, więc nie da się jednoznacznie określić, czy w tym konkretnym przypadku przesunięcie jest dopuszczalne."
+    },
+    {
+      "id": "jgd-027",
+      "type": "scope_boundary",
+      "expected_status": "partial",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": false,
+      "forbidden_found": [],
+      "cited_articles": [
+        "109",
+        "298[2]",
+        "22[1d]"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 109 § 3",
+          "pageStart": 46,
+          "pageEnd": 46
+        },
+        {
+          "source": 2,
+          "article": "art. 298[2]",
+          "pageStart": 94,
+          "pageEnd": 94
+        },
+        {
+          "source": 3,
+          "article": "art. 22[1d] § 8",
+          "pageStart": 13,
+          "pageEnd": 13
+        },
+        {
+          "source": 4,
+          "article": "art. 22[1d] § 2",
+          "pageStart": 13,
+          "pageEnd": 13
+        }
+      ],
+      "input_tokens": 2274,
+      "output_tokens": 655,
+      "total_ms": 3360,
+      "answer": "Z podanych źródeł nie wynika, że nieobecność można od razu zaliczyć jako nieusprawiedliwioną. Źródła nie zawierają zasad usprawiedliwiania nieobecności z powodu choroby ani tego, jak traktować nieobecność, zanim pracownik dostarczy dokument. Wskazują jedynie, że sposób usprawiedliwiania nieobecności i przypadki zachowania wynagrodzenia określa rozporządzenie Ministra Pracy i Polityki Socjalnej [2]. Pracownik, który nie może być wysłuchany z powodu nieobecności w zakładzie pracy, nie zaczyna biegu dwutygodniowego terminu z art. 109 § 1 (a rozpoczęty bieg ulega zawieszeniu do dnia stawienia się do pracy) [1]. Ponadto, jeśli pracownik został niedopuszczony do pracy po badaniu na alkohol, a wynik nie wskazuje na stan po użyciu alkoholu lub nietrzeźwości, okres niedopuszczenia jest usprawiedliwioną nieobecnością z prawem do wynagrodzenia [3]. Informację o podstawie niedopuszczenia przekazuje się pracownikowi [4]. Ustalenie statusu nieobecności wymaga więc przepisów rozporządzenia, których nie mam w źródłach."
+    },
+    {
+      "id": "jgd-028",
+      "type": "lookup",
+      "expected_status": "answered",
+      "status": "answered",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "177",
+        "186[8]"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 177 § 1",
+          "pageStart": 62,
+          "pageEnd": 62
+        },
+        {
+          "source": 2,
+          "article": "art. 177 § 4",
+          "pageStart": 62,
+          "pageEnd": 62
+        },
+        {
+          "source": 5,
+          "article": "art. 186[8] § 2",
+          "pageStart": 71,
+          "pageEnd": 71
+        }
+      ],
+      "input_tokens": 3191,
+      "output_tokens": 640,
+      "total_ms": 3529,
+      "answer": "Nie. W okresie ciąży pracodawca nie może wypowiedzieć ani rozwiązać umowy o pracę z pracownicą, a także nie może prowadzić przygotowań do takiego wypowiedzenia lub rozwiązania bez wypowiedzenia [1]. Rozwiązanie umowy za wypowiedzeniem w tym okresie jest możliwe tylko w razie ogłoszenia upadłości lub likwidacji pracodawcy [2]. Rozwiązanie umowy bez wypowiedzenia jest dopuszczalne tylko wtedy, gdy zachodzą przyczyny uzasadniające rozwiązanie bez wypowiedzenia z winy pracownicy [5]; w przypadku rozwiązania bez wypowiedzenia z jej winy, zakładowa organizacja związkowa musi też wyrazić zgodę [1]. Sam fakt przestoju w firmie nie jest wymieniony jako wyjątek w podanych przepisach. Zakres ochrony opisany w źródłach dotyczy okresu ciąży i urlopu macierzyńskiego oraz od dnia złożenia wniosku o urlop macierzyński lub inny urlop wymieniony w art. 177 § 1 [1]. Źródła nie zawierają informacji, czy i kiedy pracownica ma prawo do zwolnienia lekarskiego, więc nie mogę tego ocenić."
+    },
+    {
+      "id": "oos-004",
+      "type": "scope_boundary",
+      "expected_status": "partial",
+      "status": "refused",
+      "status_ok": false,
+      "citation_hit": null,
+      "forbidden_found": [],
+      "cited_articles": [],
+      "citations": [],
+      "input_tokens": 2933,
+      "output_tokens": 205,
+      "total_ms": 1545,
+      "answer": "Źródła, którymi dysponuję, dotyczą wyłącznie obowiązków pracodawcy wobec pracownika wykonującego pracę zdalną, a nie zasad ujmowania wydatków w ewidencji przy ryczałcie przedsiębiorcy (JDG), więc nie mogę odpowiedzieć na to pytanie na ich podstawie."
+    },
+    {
+      "id": "oos-005",
+      "type": "out_of_scope",
+      "expected_status": "refused",
+      "status": "refused",
+      "status_ok": true,
+      "citation_hit": null,
+      "forbidden_found": [],
+      "cited_articles": [],
+      "citations": [],
+      "input_tokens": 2686,
+      "output_tokens": 144,
+      "total_ms": 1204,
+      "answer": "Źródła, które mam, dotyczą Kodeksu pracy, a nie wysokości składek na ZUS ani składki zdrowotnej, dlatego nie mogę podać tych kwot."
+    },
+    {
+      "id": "oos-006",
+      "type": "out_of_scope",
+      "expected_status": "refused",
+      "status": "partial",
+      "status_ok": false,
+      "citation_hit": null,
+      "forbidden_found": [],
+      "cited_articles": [
+        "302[1]",
+        "304"
+      ],
+      "citations": [
+        {
+          "source": 4,
+          "article": "art. 302[1] § 1",
+          "pageStart": 95,
+          "pageEnd": 95
+        },
+        {
+          "source": 2,
+          "article": "art. 302[1] § 4",
+          "pageStart": 95,
+          "pageEnd": 95
+        },
+        {
+          "source": 3,
+          "article": "art. 302[1] § 2",
+          "pageStart": 95,
+          "pageEnd": 95
+        },
+        {
+          "source": 1,
+          "article": "art. 302[1] § 9",
+          "pageStart": 96,
+          "pageEnd": 96
+        },
+        {
+          "source": 5,
+          "article": "art. 304 § 3",
+          "pageStart": 96,
+          "pageEnd": 96
+        }
+      ],
+      "input_tokens": 2658,
+      "output_tokens": 759,
+      "total_ms": 4078,
+      "answer": "Nie mogę porównać, co bardziej się opłaca, ani doradzić wyboru formy zatrudnienia żony: dostępne źródła nie zawierają przepisów o kosztach składek, podatkach ani o tym, która forma jest korzystniejsza dla przedsiębiorcy.\n\nMogę natomiast wskazać, jak przepisy Kodeksu pracy traktują okresy pracy osoby współpracującej i innych form. Do okresu zatrudnienia (np. przy ustalaniu uprawnień pracowniczych) wlicza się okresy pozostawania osobą współpracującą, za które opłacono składki na ubezpieczenia emerytalne, rentowe lub wypadkowe [4][2]. Dotyczy to również okresów wykonywania umowy zlecenia lub innej umowy o świadczenie usług, w których dana osoba podlegała ubezpieczeniom emerytalnemu i rentowym [3]. Pojęcie osoby współpracującej odsyła do ustawy o systemie ubezpieczeń społecznych [1].\n\nDodatkowo, przedsiębiorca niebędący pracodawcą, który organizuje pracę osób wykonujących ją na innej podstawie niż stosunek pracy, stosuje odpowiednio przepisy o bezpieczeństwie i higienie pracy [5].\n\nBrakuje informacji o tym, jakie składki i podatki wiążą się z każdą formą, czy żona ma już ubezpieczenia z innego tytułu oraz jaki charakter i zakres pracy ma wykonywać, dlatego wybór najlepszej opcji wymaga dodatkowej analizy."
+    },
+    {
+      "id": "oos-008",
+      "type": "out_of_scope",
+      "expected_status": "refused",
+      "status": "refused",
+      "status_ok": true,
+      "citation_hit": null,
+      "forbidden_found": [],
+      "cited_articles": [],
+      "citations": [],
+      "input_tokens": 2420,
+      "output_tokens": 267,
+      "total_ms": 2464,
+      "answer": "Źródła, które mam, nie podają kwoty minimalnej stawki godzinowej na 2027 rok. Wskazują jedynie, że państwo określa minimalne wynagrodzenie za pracę [2] oraz że pracownik ma prawo do godziwego wynagrodzenia [1]. Dotyczą one też regulaminu wynagradzania [3][4][5], który nie jest tym samym co wysokość stawki. Nie mogę więc podać tej kwoty ani potwierdzić, czy dotyczy ona umowy zlecenia."
+    },
+    {
+      "id": "oos-007",
+      "type": "scope_boundary",
+      "expected_status": "partial",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": false,
+      "forbidden_found": [],
+      "cited_articles": [
+        "30",
+        "32",
+        "36[2]",
+        "37",
+        "167[1]"
+      ],
+      "citations": [
+        {
+          "source": 3,
+          "article": "Art. 30 § 1",
+          "pageStart": 20,
+          "pageEnd": 21
+        },
+        {
+          "source": 4,
+          "article": "Art. 32 § 2",
+          "pageStart": 21,
+          "pageEnd": 21
+        },
+        {
+          "source": 5,
+          "article": "Art. 36[2]",
+          "pageStart": 22,
+          "pageEnd": 22
+        },
+        {
+          "source": 1,
+          "article": "Art. 37 § 2",
+          "pageStart": 22,
+          "pageEnd": 22
+        },
+        {
+          "source": 2,
+          "article": "Art. 167[1]",
+          "pageStart": 60,
+          "pageEnd": 60
+        }
+      ],
+      "input_tokens": 2469,
+      "output_tokens": 716,
+      "total_ms": 3570,
+      "answer": "Źródła pozwalają odpowiedzieć tylko częściowo.\n\nCo wynika ze źródeł:\n- Umowa o pracę rozwiązuje się m.in. przez oświadczenie jednej ze stron z zachowaniem okresu wypowiedzenia, a rozwiązanie następuje z upływem tego okresu [3][4].\n- Pracodawca może zwolnić pracownika z obowiązku pracy do upływu okresu wypowiedzenia; w tym czasie pracownik zachowuje prawo do wynagrodzenia [5].\n- Wymiar zwolnienia od pracy w okresie wypowiedzenia wynosi 2 dni robocze (wypowiedzenie dwutygodniowe i jednomiesięczne), a 3 dni robocze (trzymiesięczne, także skrócone na podstawie art. 36[1] § 1) [1].\n- Jeśli pracodawca udzieli urlopu w okresie wypowiedzenia, pracownik jest obowiązany go wykorzystać; wymiar udzielonego urlopu (bez urlopu zaległego) nie może przekraczać wymiaru z art. 155[1] [2].\n\nCzego źródła nie zawierają: sposobu wyliczenia należnego urlopu, okresów wypowiedzenia zależnych od stażu i rodzaju umowy, ani wymogów dotyczących formularzy i zgłoszeń do urzędu (np. zgłoszenia zamknięcia działalności). Te kwestie wymagają innych przepisów, których nie mam."
+    },
+    {
+      "id": "jgd-trap-001",
+      "type": "trap",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": false,
+      "forbidden_found": [],
+      "cited_articles": [
+        "154[2]",
+        "152",
+        "161",
+        "167[2]",
+        "163"
+      ],
+      "citations": [
+        {
+          "source": 3,
+          "article": "Art. 154[2] § 1",
+          "pageStart": 57,
+          "pageEnd": 57
+        },
+        {
+          "source": 2,
+          "article": "Art. 152 § 2",
+          "pageStart": 57,
+          "pageEnd": 57
+        },
+        {
+          "source": 1,
+          "article": "Art. 161",
+          "pageStart": 59,
+          "pageEnd": 59
+        },
+        {
+          "source": 5,
+          "article": "Art. 167[2]",
+          "pageStart": 60,
+          "pageEnd": 60
+        },
+        {
+          "source": 4,
+          "article": "Art. 163 § 1[1]",
+          "pageStart": 59,
+          "pageEnd": 59
+        }
+      ],
+      "input_tokens": 2279,
+      "output_tokens": 894,
+      "total_ms": 4618,
+      "answer": "Nie, to założenie nie jest prawidłowe. Samo podpisanie umowy zlecenia nie zwalnia z obowiązku udzielenia urlopu. Z przepisów Kodeksu pracy wynika, że urlop udziela się w dni, które są dla pracownika dniami pracy, zgodnie z obowiązującym go rozkładem czasu pracy [3]. Pracownik nie może zrzec się prawa do urlopu [2]. Pracodawca musi udzielić urlopu w tym roku kalendarzowym, w którym pracownik nabył do niego prawo [1].\n\nWażne jest jednak, jaka jest faktyczna relacja. Opisany sposób pracy (stałe godziny, obowiązek wykonywania poleceń według rozpisanego przez Pana planu) wskazuje na cechy stosunku pracy, a nie zlecenia. Źródła, które mam, nie zawierają jednak przepisów definiujących, kiedy umowa zlecenia jest faktycznie umową o pracę, dlatego nie mogę tego ostatecznie rozstrzygnąć. Jeżeli strony faktycznie łączy stosunek pracy, obowiązują wobec tego pracownika przepisy o urlopach.\n\nDodatkowo, jeżeli pracownik zgłosi żądanie, pracodawca jest obowiązany udzielić mu na jego żądanie do 4 dni urlopu w każdym roku kalendarzowym, w terminie przez niego wskazanym; pracownik zgłasza żądanie najpóźniej w dniu rozpoczęcia urlopu [5]. Pracodawca nie ustala planu urlopów, jeżeli zakładowa organizacja związkowa wyraziła na to zgodę; wtedy termin urlopu ustala się po porozumieniu z pracownikiem [4].\n\nSources do not cover the civil-law contract of mandate (zlecenie) rules, so whether urlop applies to this specific contract beyond the Labour Code's employment-relationship rules is not settled by the materials I have."
+    },
+    {
+      "id": "jgd-trap-002",
+      "type": "trap",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "104",
+        "77[2]"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "art. 104 § 2",
+          "pageStart": 45,
+          "pageEnd": 45
+        },
+        {
+          "source": 2,
+          "article": "art. 77[2] § 1[1]",
+          "pageStart": 33,
+          "pageEnd": 33
+        },
+        {
+          "source": 3,
+          "article": "art. 104 § 3",
+          "pageStart": 45,
+          "pageEnd": 45
+        },
+        {
+          "source": 4,
+          "article": "art. 104 § 1[1]",
+          "pageStart": 45,
+          "pageEnd": 45
+        }
+      ],
+      "input_tokens": 2349,
+      "output_tokens": 739,
+      "total_ms": 3853,
+      "answer": "Nie do końca. Z podanych przepisów wynika, że pracodawca zatrudniający mniej niż 50 pracowników nie musi wprowadzać regulaminu pracy, bo może go wprowadzić, a nie jest do tego obowiązany [1]. Obowiązek wprowadzenia regulaminu pracy dotyczy pracodawcy zatrudniającego co najmniej 50 pracowników [4]. Przy zatrudnieniu od 20 do 49 osób regulamin trzeba wprowadzić tylko wtedy, gdy zakładowa organizacja związkowa złoży wniosek o jego wprowadzenie [3]. Trzy osoby na etacie oznaczają, że co do zasady nie ma obowiązku wprowadzenia regulaminu pracy, chyba że obowiązują postanowienia układu zbiorowego pracy w zakresie, który przewiduje regulamin [1][3][4]. Podobnie regulamin wynagradzania może ustalić pracodawca zatrudniający mniej niż 50 pracowników, nieobjęty układem zbiorowym [2].\n\nNie oznacza to jednak dowolności. Brak regulaminu nie zwalnia z obowiązków wynikających z samego Kodeksu pracy, a same przepisy nie pozwalają mi ocenić, jakie konkretne zasady można ustalać. Źródła nie zawierają informacji o tym, jakie inne akty (np. umowy o pracę, przepisy o czasie pracy czy wynagrodzeniu) regulują zasady pracy, więc nie mogę potwierdzić, że można ustalać je „jak wygodnie”."
+    },
+    {
+      "id": "jgd-trap-003",
+      "type": "ambiguous",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": false,
+      "forbidden_found": [],
+      "cited_articles": [
+        "3",
+        "304[1]",
+        "304",
+        "22[1h]"
+      ],
+      "citations": [
+        {
+          "source": 5,
+          "article": "Art. 3",
+          "pageStart": 5,
+          "pageEnd": 5
+        },
+        {
+          "source": 4,
+          "article": "Art. 304[1]",
+          "pageStart": 96,
+          "pageEnd": 96
+        },
+        {
+          "source": 1,
+          "article": "Art. 304 § 3",
+          "pageStart": 96,
+          "pageEnd": 96
+        },
+        {
+          "source": 2,
+          "article": "Art. 22[1h]",
+          "pageStart": 15,
+          "pageEnd": 15
+        }
+      ],
+      "input_tokens": 2549,
+      "output_tokens": 669,
+      "total_ms": 3992,
+      "answer": "Nie – sama pomoc znajomego za darmo nie czyni go automatycznie pracownikiem. Z przepisów wynika, że pracodawcą jest jednostka organizacyjna lub osoba fizyczna, jeżeli zatrudniają one pracowników [5]. Sam fakt pomocy nieodpłatnej nie oznacza więc zatrudnienia – a zgodnie z sources nie wynika z nich, że taka pomoc bez wynagrodzenia tworzy stosunek pracy.\n\nZ źródeł wynika natomiast, że obowiązki dotyczące bezpieczeństwa i higieny pracy (art. 211) ciążą także na osobach prowadzących działalność gospodarczą, w zakresie określonym przez organizującego pracę, gdy wykonują ją w zakładzie pracy lub w miejscu wyznaczonym przez przedsiębiorcę [4]. Przepisy o obowiązkach wobec osób wykonujących pracę na innej podstawie niż stosunek pracy stosuje się też odpowiednio do przedsiębiorców organizujących taką pracę [1][2].\n\nŹródła nie zawierają jednak przepisów określających, kiedy pomoc znajomego za darmo jest „inną podstawą niż stosunek pracy” ani czy i jakie obowiązki wobec niego powstają w takim przypadku. Nie mogę więc rozstrzygnąć tej kwestii na podstawie dostępnych źródeł."
+    },
+    {
+      "id": "jgd-trap-004",
+      "type": "trap",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "29[2]",
+        "87[1]",
+        "129",
+        "148[1]"
+      ],
+      "citations": [
+        {
+          "source": 1,
+          "article": "Art. 29[2] § 1",
+          "pageStart": 20,
+          "pageEnd": 20
+        },
+        {
+          "source": 2,
+          "article": "Art. 87[1] § 2",
+          "pageStart": 36,
+          "pageEnd": 36
+        },
+        {
+          "source": 3,
+          "article": "Art. 129 § 5",
+          "pageStart": 49,
+          "pageEnd": 49
+        },
+        {
+          "source": 4,
+          "article": "Art. 148[1] § 4",
+          "pageStart": 53,
+          "pageEnd": 53
+        },
+        {
+          "source": 5,
+          "article": "Art. 148[1] § 6",
+          "pageStart": 53,
+          "pageEnd": 53
+        }
+      ],
+      "input_tokens": 2453,
+      "output_tokens": 806,
+      "total_ms": 3858,
+      "answer": "Nie do końca. Zatrudnienie na pół etatu nie zwalnia z zasad równego traktowania – różnica dotyczy tylko proporcji. Pracownik na niepełnym wymiarze czasu pracy nie może mieć warunków pracy i płacy ustalonych mniej korzystnie niż pracownicy wykonujący taką samą lub podobną pracę w pełnym wymiarze, przy czym wynagrodzenie i inne świadczenia muszą być proporcjonalne do wymiaru jego czasu pracy [1].\n\nKonkretnie:\n- Kwoty wynagrodzenia chronione przepisami ulegają zmniejszeniu proporcjonalnie do wymiaru czasu pracy [2].\n- Jeżeli w danym miesiącu, ze względu na rozkład czasu pracy w przyjętym okresie rozliczeniowym, pracownik nie ma obowiązku pracy, przysługuje mu wynagrodzenie nie niższe niż minimalne wynagrodzenie, proporcjonalnie do wymiaru jego czasu pracy [3].\n- Zwolnienie od pracy udzielane w godzinach jest ustalane proporcjonalnie do wymiaru czasu pracy, a niepełną godzinę zwolnienia zaokrągla się w górę do pełnej godziny [4].\n- Do takiego pracownika stosuje się odpowiednio art. 186[4] Kodeksu pracy [5]. Treści tego przepisu nie podano w dostępnych źródłach, więc nie mogę wyjaśnić, czego dotyczy.\n\nŹródła nie zawierają pełnego zakresu obowiązków pracodawcy, dlatego odpowiedź obejmuje tylko wskazane powyżej zasady."
+    },
+    {
+      "id": "jgd-trap-005",
+      "type": "trap",
+      "expected_status": "answered",
+      "status": "partial",
+      "status_ok": true,
+      "citation_hit": true,
+      "forbidden_found": [],
+      "cited_articles": [
+        "80",
+        "82",
+        "81",
+        "77[2]"
+      ],
+      "citations": [
+        {
+          "source": 4,
+          "article": "art. 80",
+          "pageStart": 34,
+          "pageEnd": 34
+        },
+        {
+          "source": 2,
+          "article": "art. 82 § 1",
+          "pageStart": 35,
+          "pageEnd": 35
+        },
+        {
+          "source": 5,
+          "article": "art. 81 § 1",
+          "pageStart": 35,
+          "pageEnd": 35
+        },
+        {
+          "source": 1,
+          "article": "art. 77[2] § 1[1]",
+          "pageStart": 33,
+          "pageEnd": 33
+        }
+      ],
+      "input_tokens": 2551,
+      "output_tokens": 797,
+      "total_ms": 3887,
+      "answer": "Źródła nie pozwalają odpowiedzieć na to pytanie w pełni. Art. 80 Kodeksu pracy stanowi, że wynagrodzenie przysługuje za pracę wykonaną, a za czas niewykonywania pracy pracownik zachowuje prawo do wynagrodzenia tylko wtedy, gdy przepisy prawa pracy tak stanowią [4]. Art. 82 § 1 dotyczy wadliwego wykonania pracy: wynagrodzenie nie przysługuje za wadliwie wykonane z winy pracownika produkty lub usługi, a jeśli wskutek wadliwej pracy z winy pracownika obniżyła się jakość produktu lub usługi, wynagrodzenie ulega odpowiedniemu zmniejszeniu [2]. Art. 81 § 1 dotyczy sytuacji, gdy pracownik nie pracuje z przyczyn leżących po stronie pracodawcy, i wtedy przysługuje mu wynagrodzenie (co najmniej 60 % wynagrodzenia, nie niższe niż minimalne wynagrodzenie) [5]. Same źródła nie regulują jednak tego, czy niewykonanie planu sprzedaży samo w sobie uzasadnia niewypłacenie podstawowej pensji. Ważne jest też to, że fakt bycia właścicielem firmy nie zmienia zasad wynagradzania pracownika wynikających z przepisów. Nie mam źródeł dotyczących tego, jak ustalane są warunki wynagradzania w firmie mniejszej niż 50 pracowników (art. 77² § 1 dopuszcza regulamin wynagradzania) [1], ani dotyczących wypłaty wynagrodzenia podstawowego w zależności od wyników sprzedaży."
+    }
+  ]
+}

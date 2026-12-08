@@ -65,11 +65,13 @@ Use `--ids kp-t01 kp-t04` to check single questions without saving a result.
 | Date | Chunking | Embeddings | Answer recall@1 | Answer recall@5 | Answer MRR@5 | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-07 | `fixed-1000-200` | `voyage-4` | 0.35 |  0.8 | 0.555 | **Baseline**, 55 questions |
+| 2026-12-08 | `structure-v1` | `voyage-4` | 0.51 | 0.64 | 0.555 | Paragraph chunks with context and date filter (ADR-003); recall@10 0.73 vs 0.89 |
 
 ### Answers
 
 | Date | Retrieval | Model | Status accuracy | Full answers | Citation hit rate | False refusals | Tokens in / out per question | Latency p50 / p95 | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-08 | `fixed-1000-200`, top 5 | `claude-haiku-5-5` | 0.98 | 0.48 (26 of 55) | 0.86 | 1 | 3,960 / 640 | 3.5 s / 5.0 s | **Baseline**, 62 questions |
+| 2026-12-08 | `fixed-1000-200`, top 5 | `claude-haiku-5-5` | 0.98 | 0.48 (27 of 56) | 0.86 | 1 | 3,960 / 640 | 3.5 s / 5.0 s | **Baseline**, 62 questions |
+| 2026-12-08 | `structure-v1`, top 5 | `claude-haiku-5-5` | 0.97 | 0.46 (26 of 56) | 0.76 | 1 | 2,490 / 580 | 3.1 s / 4.7 s | Temporal questions now correct (`kp-t04`); fewer colloquial answers |
 
 These checks do not judge whether an answer is correct. `kp-t04` passes all of them but gives the wrong wording for the date it asks about (see `docs/notes/baseline-observations.md`). An LLM judge comparing answers with `reference_answer` is planned.
