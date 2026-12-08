@@ -19,6 +19,12 @@ describe('formatSources', () => {
     expect(text).toContain('<source id="1" act="kodeks-pracy" pages="21">');
     expect(text).toContain('<source id="2" act="kodeks-pracy" pages="21-22">');
   });
+
+  it('names the article of structure-aware sources, keeping its suffix', () => {
+    const text = formatSources([chunk({ article: '148[1]' })]);
+
+    expect(text).toContain('<source id="1" act="kodeks-pracy" article="148[1]" pages="21">');
+  });
 });
 
 describe('buildUserMessage', () => {

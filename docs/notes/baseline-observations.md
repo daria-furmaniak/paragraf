@@ -144,3 +144,34 @@ Paragraph-level chunks with a context heading and validity dates (ADR-003), filt
 1. **Small-to-big retrieval:** search paragraphs, but give the model the whole article for each hit. Keeps the precision of small chunks and restores context.
 2. **Hybrid search:** full-text search alongside vectors, for questions whose key words do appear in the statute.
 3. **Query rewriting:** turn colloquial questions into the statute's vocabulary before searching (the remaining misses such as art. 81 and art. 22).
+
+## Experiment: small-to-big retrieval (2026-12-08)
+
+Search still runs over `structure-v1` paragraphs (with the date filter), but the 50 best paragraphs are grouped by article, articles are ranked by their best paragraph, and each of the top 5 is passed to the model as one source assembled from all of its paragraphs in force. Articles over 6,000 characters (4 of 423, e.g. art. 29 and 183) keep only the paragraphs that were hits, with `[…]` for the gaps. Enabled with `RETRIEVAL_EXPAND=article`; evaluated with `evaluate_retrieval --expand article`.
+
+| Metric | Baseline | `structure-v1` | + article expansion |
+| --- | --- | --- | --- |
+| Answer recall@1 | 0.35 | 0.51 | **0.56** |
+| Answer recall@5 | **0.80** | 0.64 | 0.69 |
+| Answer recall@10 | **0.89** | 0.73 | 0.855 |
+| Answer MRR@5 | 0.555 | 0.555 | **0.614** |
+| Full answers from `/ask` | 0.48 | 0.46 | 0.50 |
+| Citation hit rate | **0.86** | 0.76 | 0.78 |
+| Input tokens per question | 3,960 | **2,490** | 4,580 |
+
+### Findings
+
+- **Retrieval improved on every metric** compared with `structure-v1`, and recall@10 is close to the baseline again. Most colloquial questions are back in the top 10.
+- **Answers did not improve.** One more full answer (28 vs 26 of 56) is within noise, while input tokens grew by 84%.
+- **A citation bug surfaced.** In the first run the model cited art. 148 instead of art. 148[1] in 4 answers (`kp-016`, `jgd-005`, `jgd-021`, `jgd-026`; 1 in `structure-v1`, 0 in the baseline). With paragraph sources the full number repeated in every context line; in an assembled article it appears once, followed by bare `§ 2.` lines, and the model rebuilt the number without the suffix. Fix: `<source … article="148[1]">` plus a prompt rule that the bracketed number is part of the article number. Citation hit rate went from 0.745 to 0.78 and the suffix errors disappeared. The fix applies to every structure-aware source, not only to this mode.
+- **The remaining misses are a vocabulary gap.** `jgd-001`, `jgd-024`, `jgd-025`, `jgd-027` and `jgd-trap-001` are not in the top 10 with any strategy: the colloquial question is not semantically close to any paragraph. More context cannot fix that.
+
+### Decision
+
+Keep the code, but default to `RETRIEVAL_EXPAND=none`: better ranking that does not turn into better answers is not worth 84% more input tokens. Revisit when the answer judge (LLM vs `reference_answer`) can show whether whole articles make answers more complete in ways the current metrics miss.
+
+### Next experiments
+
+1. **Query rewriting** into the statute's vocabulary, aimed at the vocabulary-gap misses above.
+2. **Hybrid search** (full-text + vectors), including the missing-space dictionary fix.
+3. Re-run `structure-v1` answers with the `article` attribute to measure the citation fix on its own.
