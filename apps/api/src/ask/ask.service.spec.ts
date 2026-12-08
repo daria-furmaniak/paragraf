@@ -21,11 +21,12 @@ const generated: GeneratedAnswer = {
 };
 
 function setup(found: RetrievedChunk[]) {
-  const retrieval = { search: vi.fn().mockResolvedValue(found) };
+  const search = vi.fn().mockResolvedValue(found);
+  const retrieval = { search };
   const generate = vi.fn().mockResolvedValue(generated);
   const generator: AnswerGenerator = { generate };
   const service = new AskService(retrieval as unknown as RetrievalService, generator);
-  return { service, generate };
+  return { service, generate, search };
 }
 
 describe('AskService', () => {
@@ -40,6 +41,14 @@ describe('AskService', () => {
     ]);
     expect(result.sources.map((s) => s.source)).toEqual([1, 2]);
     expect(result.usage).toEqual({ inputTokens: 1200, outputTokens: 80 });
+  });
+
+  it('searches only wordings in force on the question date', async () => {
+    const { service, search } = setup(chunks);
+
+    await service.ask('Jak definiowano mobbing?', '2026-10-15');
+
+    expect(search).toHaveBeenCalledWith('Jak definiowano mobbing?', '2026-10-15');
   });
 
   it('drops citations that point at sources the model was not given', async () => {
