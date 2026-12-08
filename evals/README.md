@@ -66,6 +66,7 @@ Use `--ids kp-t01 kp-t04` to check single questions without saving a result.
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-07 | `fixed-1000-200` | `voyage-4` | 0.35 |  0.8 | 0.555 | **Baseline**, 55 questions |
 | 2026-12-08 | `structure-v1` | `voyage-4` | 0.51 | 0.64 | 0.555 | Paragraph chunks with context and date filter (ADR-003); recall@10 0.73 vs 0.89 |
+| 2026-12-08 | `structure-v1` + article expansion | `voyage-4` | 0.56 | 0.69 | 0.614 | Small-to-big: search paragraphs, return whole articles (k = 5 articles); recall@10 0.855 |
 
 ### Answers
 
@@ -73,5 +74,7 @@ Use `--ids kp-t01 kp-t04` to check single questions without saving a result.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-08 | `fixed-1000-200`, top 5 | `claude-haiku-5-5` | 0.98 | 0.48 (27 of 56) | 0.86 | 1 | 3,960 / 640 | 3.5 s / 5.0 s | **Baseline**, 62 questions |
 | 2026-12-08 | `structure-v1`, top 5 | `claude-haiku-5-5` | 0.97 | 0.46 (26 of 56) | 0.76 | 1 | 2,490 / 580 | 3.1 s / 4.7 s | Temporal questions now correct (`kp-t04`); fewer colloquial answers |
+| 2026-12-08 | `structure-v1` + article expansion, top 5 | `claude-haiku-5-5` | 0.97 | 0.48 (27 of 56) | 0.745 | 2 | 4,490 / 645 | 3.5 s / 5.1 s | Model dropped article suffixes (148[1] → 148) in 4 answers |
+| 2026-12-08 | same + `article` attribute on sources | `claude-haiku-5-5` | 0.97 | 0.50 (28 of 56) | 0.78 | 2 | 4,580 / 675 | 3.4 s / 5.2 s | Suffix errors fixed; not adopted as default (cost +84% vs `structure-v1`) |
 
 These checks do not judge whether an answer is correct. `kp-t04` passes all of them but gives the wrong wording for the date it asks about (see `docs/notes/baseline-observations.md`). An LLM judge comparing answers with `reference_answer` is planned.

@@ -1,0 +1,1215 @@
+{
+  "run_at": "2026-12-08T21:27:01+00:00",
+  "act_id": "kodeks-pracy",
+  "chunking": "structure-v1",
+  "expand": "article",
+  "max_article_chars": 6000,
+  "embedding_model": "voyage-4",
+  "k": 5,
+  "summary": {
+    "questions": 55,
+    "article_recall@5": 0.782,
+    "answer_recall@5": 0.691,
+    "article_recall@10": 0.909,
+    "answer_recall@10": 0.855,
+    "answer_mrr@5": 0.614
+  },
+  "questions": [
+    {
+      "id": "kp-001",
+      "type": "lookup",
+      "articles": [
+        "36"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        197,
+        226,
+        155,
+        209,
+        196,
+        244,
+        213,
+        188,
+        607,
+        233
+      ]
+    },
+    {
+      "id": "kp-002",
+      "type": "lookup",
+      "articles": [
+        "154"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        658,
+        899,
+        654,
+        663,
+        677,
+        674,
+        557,
+        667,
+        681,
+        656
+      ]
+    },
+    {
+      "id": "kp-003",
+      "type": "lookup",
+      "articles": [
+        "25[1]"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        155,
+        181,
+        144,
+        149,
+        11,
+        1118,
+        324,
+        694,
+        546,
+        162
+      ]
+    },
+    {
+      "id": "kp-004",
+      "type": "lookup",
+      "articles": [
+        "25[1]"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        155,
+        149,
+        181,
+        144,
+        162,
+        324,
+        443,
+        11,
+        694,
+        614
+      ]
+    },
+    {
+      "id": "kp-005",
+      "type": "lookup",
+      "articles": [
+        "129"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        546,
+        555,
+        572,
+        566,
+        614,
+        636,
+        593,
+        569,
+        889,
+        571
+      ]
+    },
+    {
+      "id": "kp-006",
+      "type": "lookup",
+      "articles": [
+        "151[1]"
+      ],
+      "article_rank": 2,
+      "answer_rank": 2,
+      "retrieved": [
+        642,
+        620,
+        630,
+        636,
+        624,
+        614,
+        572,
+        628,
+        634,
+        605
+      ]
+    },
+    {
+      "id": "kp-007",
+      "type": "lookup",
+      "articles": [
+        "167[2]"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        693,
+        658,
+        654,
+        677,
+        680,
+        656,
+        663,
+        694,
+        681,
+        711
+      ]
+    },
+    {
+      "id": "kp-008",
+      "type": "lookup",
+      "articles": [
+        "168"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        695,
+        680,
+        693,
+        656,
+        669,
+        679,
+        692,
+        696,
+        674,
+        682
+      ]
+    },
+    {
+      "id": "kp-009",
+      "type": "lookup",
+      "articles": [
+        "132"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        557,
+        560,
+        23,
+        663,
+        569,
+        564,
+        597,
+        893,
+        599,
+        577
+      ]
+    },
+    {
+      "id": "kp-010",
+      "type": "lookup",
+      "articles": [
+        "133"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        560,
+        557,
+        893,
+        663,
+        23,
+        597,
+        653,
+        693,
+        599,
+        569
+      ]
+    },
+    {
+      "id": "kp-011",
+      "type": "lookup",
+      "articles": [
+        "134"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        564,
+        577,
+        557,
+        586,
+        569,
+        889,
+        560,
+        598,
+        582,
+        837
+      ]
+    },
+    {
+      "id": "kp-012",
+      "type": "lookup",
+      "articles": [
+        "85"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        379,
+        384,
+        387,
+        696,
+        188,
+        546,
+        1093,
+        674,
+        164,
+        566
+      ]
+    },
+    {
+      "id": "kp-013",
+      "type": "lookup",
+      "articles": [
+        "97"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        458,
+        445,
+        466,
+        470,
+        446,
+        451,
+        443,
+        442,
+        454,
+        456
+      ]
+    },
+    {
+      "id": "kp-014",
+      "type": "lookup",
+      "articles": [
+        "180"
+      ],
+      "article_rank": 2,
+      "answer_rank": 2,
+      "retrieved": [
+        806,
+        736,
+        763,
+        790,
+        755,
+        764,
+        753,
+        762,
+        682,
+        808
+      ]
+    },
+    {
+      "id": "kp-015",
+      "type": "lookup",
+      "articles": [
+        "188"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        839,
+        790,
+        786,
+        811,
+        764,
+        704,
+        771,
+        599,
+        709,
+        806
+      ]
+    },
+    {
+      "id": "kp-016",
+      "type": "lookup",
+      "articles": [
+        "148[1]"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        599,
+        233,
+        839,
+        736,
+        811,
+        688,
+        851,
+        790,
+        704,
+        720
+      ]
+    },
+    {
+      "id": "kp-017",
+      "type": "lookup",
+      "articles": [
+        "67[33]"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        320,
+        274,
+        281,
+        592,
+        273,
+        291,
+        308,
+        593,
+        627,
+        309
+      ]
+    },
+    {
+      "id": "kp-t01",
+      "type": "temporal",
+      "articles": [
+        "94[3]"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        424,
+        34,
+        436,
+        56,
+        415,
+        499,
+        62,
+        68,
+        45,
+        19
+      ]
+    },
+    {
+      "id": "kp-t02",
+      "type": "temporal",
+      "articles": [
+        "94[3]"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        424,
+        34,
+        56,
+        436,
+        62,
+        84,
+        45,
+        519,
+        19,
+        515
+      ]
+    },
+    {
+      "id": "kp-t03",
+      "type": "temporal",
+      "articles": [
+        "18[3d]"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        56,
+        62,
+        424,
+        68,
+        49,
+        66,
+        45,
+        436,
+        387,
+        34
+      ]
+    },
+    {
+      "id": "kp-t04",
+      "type": "temporal",
+      "articles": [
+        "94[3]"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        419,
+        34,
+        59,
+        415,
+        499,
+        1044,
+        45,
+        84,
+        1093,
+        19
+      ]
+    },
+    {
+      "id": "jgd-001",
+      "type": "lookup",
+      "articles": [
+        "3",
+        "2"
+      ],
+      "article_rank": null,
+      "answer_rank": null,
+      "retrieved": [
+        1134,
+        1141,
+        1139,
+        122,
+        3,
+        495,
+        1118,
+        349,
+        877,
+        914
+      ]
+    },
+    {
+      "id": "jgd-002",
+      "type": "lookup",
+      "articles": [
+        "3"
+      ],
+      "article_rank": 6,
+      "answer_rank": 6,
+      "retrieved": [
+        1134,
+        122,
+        1141,
+        1139,
+        3,
+        2,
+        1118,
+        914,
+        74,
+        349
+      ]
+    },
+    {
+      "id": "jgd-003",
+      "type": "lookup",
+      "articles": [
+        "94"
+      ],
+      "article_rank": 5,
+      "answer_rank": 5,
+      "retrieved": [
+        448,
+        3,
+        914,
+        495,
+        415,
+        455,
+        349,
+        1139,
+        1134,
+        867
+      ]
+    },
+    {
+      "id": "jgd-004",
+      "type": "lookup",
+      "articles": [
+        "104",
+        "104",
+        "104",
+        "150"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        495,
+        499,
+        607,
+        436,
+        349,
+        504,
+        502,
+        546,
+        281,
+        7
+      ]
+    },
+    {
+      "id": "jgd-005",
+      "type": "lookup",
+      "articles": [
+        "3[1]"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        3,
+        448,
+        2,
+        1039,
+        495,
+        87,
+        74,
+        930,
+        32,
+        122
+      ]
+    },
+    {
+      "id": "jgd-006",
+      "type": "lookup",
+      "articles": [
+        "22",
+        "22",
+        "22"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        74,
+        1134,
+        122,
+        341,
+        1139,
+        1132,
+        1,
+        1118,
+        164,
+        3
+      ]
+    },
+    {
+      "id": "jgd-007",
+      "type": "lookup",
+      "articles": [
+        "22",
+        "22"
+      ],
+      "article_rank": 8,
+      "answer_rank": 8,
+      "retrieved": [
+        1134,
+        1118,
+        122,
+        3,
+        2,
+        1139,
+        1141,
+        74,
+        1,
+        341
+      ]
+    },
+    {
+      "id": "jgd-008",
+      "type": "lookup",
+      "articles": [
+        "22",
+        "22",
+        "22"
+      ],
+      "article_rank": 6,
+      "answer_rank": 6,
+      "retrieved": [
+        1134,
+        122,
+        1132,
+        155,
+        1139,
+        74,
+        1118,
+        1141,
+        324,
+        164
+      ]
+    },
+    {
+      "id": "jgd-009",
+      "type": "lookup",
+      "articles": [
+        "29"
+      ],
+      "article_rank": 4,
+      "answer_rank": 4,
+      "retrieved": [
+        161,
+        327,
+        155,
+        164,
+        149,
+        18,
+        257,
+        197,
+        634,
+        162
+      ]
+    },
+    {
+      "id": "jgd-010",
+      "type": "lookup",
+      "articles": [
+        "229"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        970,
+        997,
+        987,
+        102,
+        115,
+        989,
+        594,
+        886,
+        238,
+        309
+      ]
+    },
+    {
+      "id": "jgd-011",
+      "type": "trap",
+      "articles": [
+        "237[3]",
+        "237[3]"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        1015,
+        1039,
+        1025,
+        1022,
+        309,
+        914,
+        1044,
+        1134,
+        905,
+        922
+      ]
+    },
+    {
+      "id": "jgd-012",
+      "type": "trap",
+      "articles": [
+        "207",
+        "207"
+      ],
+      "article_rank": 9,
+      "answer_rank": 9,
+      "retrieved": [
+        524,
+        528,
+        914,
+        522,
+        1134,
+        1139,
+        920,
+        992,
+        905,
+        521
+      ]
+    },
+    {
+      "id": "jgd-013",
+      "type": "ambiguous",
+      "articles": [
+        "67[19]",
+        "67[19]",
+        "67[19]"
+      ],
+      "article_rank": 6,
+      "answer_rank": 6,
+      "retrieved": [
+        273,
+        291,
+        306,
+        293,
+        309,
+        274,
+        308,
+        281,
+        303,
+        320
+      ]
+    },
+    {
+      "id": "jgd-014",
+      "type": "lookup",
+      "articles": [
+        "67[24]",
+        "67[24]",
+        "67[24]"
+      ],
+      "article_rank": 2,
+      "answer_rank": 2,
+      "retrieved": [
+        299,
+        294,
+        399,
+        1028,
+        535,
+        309,
+        308,
+        1034,
+        538,
+        281
+      ]
+    },
+    {
+      "id": "jgd-015",
+      "type": "lookup",
+      "articles": [
+        "100",
+        "101[1]"
+      ],
+      "article_rank": 2,
+      "answer_rank": 7,
+      "retrieved": [
+        477,
+        475,
+        480,
+        87,
+        481,
+        162,
+        473,
+        164,
+        134,
+        532
+      ]
+    },
+    {
+      "id": "jgd-016",
+      "type": "trap",
+      "articles": [
+        "91",
+        "119",
+        "114",
+        "115",
+        "87"
+      ],
+      "article_rank": 1,
+      "answer_rank": null,
+      "retrieved": [
+        527,
+        534,
+        522,
+        530,
+        521,
+        523,
+        524,
+        535,
+        372,
+        528
+      ]
+    },
+    {
+      "id": "jgd-017",
+      "type": "lookup",
+      "articles": [
+        "30",
+        "52",
+        "52"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        188,
+        233,
+        230,
+        337,
+        194,
+        211,
+        102,
+        507,
+        84,
+        454
+      ]
+    },
+    {
+      "id": "jgd-018",
+      "type": "lookup",
+      "articles": [
+        "29[2]"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        180,
+        394,
+        144,
+        490,
+        378,
+        45,
+        546,
+        418,
+        62,
+        162
+      ]
+    },
+    {
+      "id": "jgd-019",
+      "type": "lookup",
+      "articles": [
+        "135",
+        "129",
+        "150"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        566,
+        593,
+        546,
+        582,
+        596,
+        581,
+        594,
+        586,
+        572,
+        592
+      ]
+    },
+    {
+      "id": "jgd-020",
+      "type": "trap",
+      "articles": [
+        "150",
+        "129",
+        "140[1]"
+      ],
+      "article_rank": 2,
+      "answer_rank": null,
+      "retrieved": [
+        605,
+        546,
+        581,
+        582,
+        596,
+        543,
+        555,
+        588,
+        630,
+        572
+      ]
+    },
+    {
+      "id": "jgd-021",
+      "type": "ambiguous",
+      "articles": [
+        "151",
+        "151[1]"
+      ],
+      "article_rank": 2,
+      "answer_rank": 2,
+      "retrieved": [
+        624,
+        614,
+        630,
+        634,
+        368,
+        620,
+        628,
+        374,
+        372,
+        546
+      ]
+    },
+    {
+      "id": "jgd-022",
+      "type": "trap",
+      "articles": [
+        "151[11]",
+        "151[11]"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        649,
+        628,
+        627,
+        620,
+        653,
+        560,
+        597,
+        593,
+        624,
+        646
+      ]
+    },
+    {
+      "id": "jgd-023",
+      "type": "trap",
+      "articles": [
+        "85",
+        "85"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        379,
+        384,
+        387,
+        1093,
+        396,
+        546,
+        349,
+        399,
+        566,
+        394
+      ]
+    },
+    {
+      "id": "jgd-024",
+      "type": "trap",
+      "articles": [
+        "87",
+        "91",
+        "85"
+      ],
+      "article_rank": null,
+      "answer_rank": null,
+      "retrieved": [
+        530,
+        534,
+        527,
+        523,
+        528,
+        372,
+        521,
+        522,
+        524,
+        1099
+      ]
+    },
+    {
+      "id": "jgd-025",
+      "type": "lookup",
+      "articles": [
+        "81"
+      ],
+      "article_rank": null,
+      "answer_rank": null,
+      "retrieved": [
+        682,
+        690,
+        654,
+        711,
+        1113,
+        344,
+        557,
+        686,
+        663,
+        343
+      ]
+    },
+    {
+      "id": "jgd-026",
+      "type": "ambiguous",
+      "articles": [
+        "163",
+        "164",
+        "167[2]"
+      ],
+      "article_rank": 1,
+      "answer_rank": 10,
+      "retrieved": [
+        686,
+        654,
+        663,
+        589,
+        690,
+        627,
+        599,
+        693,
+        649,
+        682
+      ]
+    },
+    {
+      "id": "jgd-027",
+      "type": "scope_boundary",
+      "articles": [
+        "92",
+        "41"
+      ],
+      "article_rank": null,
+      "answer_rank": null,
+      "retrieved": [
+        511,
+        1113,
+        102,
+        507,
+        233,
+        337,
+        589,
+        115,
+        690,
+        368
+      ]
+    },
+    {
+      "id": "jgd-028",
+      "type": "lookup",
+      "articles": [
+        "177"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        720,
+        729,
+        832,
+        337,
+        244,
+        728,
+        843,
+        726,
+        718,
+        809
+      ]
+    },
+    {
+      "id": "oos-007",
+      "type": "scope_boundary",
+      "articles": [
+        "171",
+        "36"
+      ],
+      "article_rank": 6,
+      "answer_rank": 6,
+      "retrieved": [
+        204,
+        692,
+        188,
+        194,
+        203,
+        696,
+        197,
+        201,
+        238,
+        206
+      ]
+    },
+    {
+      "id": "jgd-trap-001",
+      "type": "trap",
+      "articles": [
+        "22",
+        "22",
+        "22"
+      ],
+      "article_rank": null,
+      "answer_rank": null,
+      "retrieved": [
+        680,
+        654,
+        663,
+        682,
+        1139,
+        693,
+        1118,
+        1134,
+        122,
+        690
+      ]
+    },
+    {
+      "id": "jgd-trap-002",
+      "type": "trap",
+      "articles": [
+        "94",
+        "104",
+        "150"
+      ],
+      "article_rank": 1,
+      "answer_rank": null,
+      "retrieved": [
+        495,
+        349,
+        499,
+        502,
+        436,
+        7,
+        144,
+        607,
+        546,
+        3
+      ]
+    },
+    {
+      "id": "jgd-trap-003",
+      "type": "ambiguous",
+      "articles": [
+        "22",
+        "2"
+      ],
+      "article_rank": 6,
+      "answer_rank": 9,
+      "retrieved": [
+        1134,
+        122,
+        1118,
+        1139,
+        2,
+        1,
+        3,
+        1141,
+        74,
+        341
+      ]
+    },
+    {
+      "id": "jgd-trap-004",
+      "type": "trap",
+      "articles": [
+        "29[2]"
+      ],
+      "article_rank": 1,
+      "answer_rank": 1,
+      "retrieved": [
+        180,
+        394,
+        546,
+        599,
+        495,
+        555,
+        45,
+        1132,
+        144,
+        658
+      ]
+    },
+    {
+      "id": "jgd-trap-005",
+      "type": "trap",
+      "articles": [
+        "80",
+        "85"
+      ],
+      "article_rank": 3,
+      "answer_rank": 3,
+      "retrieved": [
+        349,
+        372,
+        367,
+        368,
+        11,
+        62,
+        217,
+        378,
+        27,
+        387
+      ]
+    }
+  ]
+}
