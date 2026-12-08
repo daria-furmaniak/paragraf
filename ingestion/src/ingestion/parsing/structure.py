@@ -3,7 +3,10 @@
 Part (dział) -> chapter (rozdział) -> section (oddział) -> article -> paragraph (§).
 Points, letters and indents stay inside the paragraph text, one per line.
 Footnote markers ("{{fn:28}}") are removed from the text and recorded on the unit
-they belong to: right after an article number -> the article, otherwise -> the paragraph.
+they belong to:
+- right after an article number -> `Article.footnotes` (the whole article, e.g. its wording),
+- right after a paragraph number -> `Paragraph.footnotes` (the whole paragraph),
+- anywhere else -> `Paragraph.inline_footnotes` (a sentence or a point inside it).
 """
 
 import re
@@ -28,6 +31,7 @@ class Paragraph:
     number: str | None
     text: str = ""
     footnotes: list[int] = field(default_factory=list)
+    inline_footnotes: list[int] = field(default_factory=list)
     page_start: int = 0
     page_end: int = 0
 
@@ -81,7 +85,7 @@ def _markers(text: str) -> list[int]:
 
 
 def _append(paragraph: Paragraph, text: str, line: LogicalLine) -> None:
-    paragraph.footnotes.extend(_markers(text))
+    paragraph.inline_footnotes.extend(_markers(text))
     clean = FOOTNOTE.sub("", text).strip()
     if clean:
         if not paragraph.text:
@@ -159,6 +163,8 @@ def parse_structure(lines: list[Line]) -> list[Article]:
     # Drop the empty opening paragraph when an article starts directly with "§ 1."
     for article in articles:
         article.paragraphs = [
-            p for p in article.paragraphs if p.text or p.number is not None or p.footnotes
+            p
+            for p in article.paragraphs
+            if p.text or p.number is not None or p.footnotes or p.inline_footnotes
         ] or article.paragraphs[:1]
     return articles
