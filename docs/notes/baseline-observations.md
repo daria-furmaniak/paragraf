@@ -91,3 +91,25 @@ Setup: retrieval as above (top 5), `claude-haiku-5-5`, structured output with st
 2. **The model is honest when sources are missing.** In the trap and out-of-scope questions it did not fill gaps with its own knowledge. Completeness has to come from better retrieval, not from relaxing the "sources only" rule.
 3. **Retrieval for in-scope topics looks strong** (similarity 0.64–0.75 for mobbing), while the out-of-scope question scored 0.41–0.46. A similarity threshold for an early refusal may be possible; it needs the distribution over the whole dataset before choosing a value.
 4. **Overlapping chunks repeat content.** For mobbing, 3 of 5 sources contain the same paragraph, which wastes context. Structure-aware chunking should remove most of this.
+
+## Answer evaluation baseline (2026-12-08)
+
+All 62 questions through `/ask` with `claude-haiku-5-5` (results: `evals/results/2026-12-08_answers_haiku.json`).
+
+| Metric | Value |
+| --- | --- |
+| Status accuracy | 0.98 (one false refusal) |
+| Refusal recall (out of scope) | 1.00 |
+| Full answers (in scope) | 0.48: 20 of 21 `kp-*`, 6 of 34 `jgd-*` |
+| Citation hit rate | 0.86 |
+| Tokens per question | about 3,960 in, 640 out |
+| Latency | p50 3.5 s, p95 5.0 s |
+
+### Findings
+
+1. **Partial answers measure retrieval gaps.** The model answers in full almost every question that uses the statute's words, but only 6 of 34 colloquial questions. In the rest it says honestly that the sources are not enough. Better retrieval should turn these into full answers.
+2. **Refusals are reliable.** All out-of-scope questions were refused, with no amounts or rules from memory. The only false refusal (`jgd-trap-001`) is a retrieval miss: art. 22 was never retrieved.
+3. **Temporal answers are still wrong in a way the checks miss.** `kp-t04` (mobbing on 2026-10-15) gives the new wording, which was not yet in force; it passes status, citation and forbidden-content checks. `kp-t01` is flagged for "długotrwał", although it mentions the old wording only as the earlier version. Keyword checks are too blunt for these cases; they need date-aware retrieval (stage 2) and an LLM judge.
+4. **Right content, wrong article number.** `kp-t03` quotes the correct rule but attributes it to art. 18[3e] instead of 18[3d]: the chunk did not include the article heading. Structure-aware chunking should fix this.
+5. **Results vary between runs.** Two runs on the same day differed for a few questions (e.g. `kp-t04` was `partial` in the first run, and two answers had no citation list). Comparisons should use several runs or focus on large differences.
+6. **The evaluation itself needed fixes.** Superscript article numbers ("art. 94³") were first scored as misses, and an omitted `citations` field and answers cut off at 1,024 output tokens caused API errors. Each was caught by the evaluation and fixed in code or schema.

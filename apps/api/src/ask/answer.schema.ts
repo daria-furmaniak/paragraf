@@ -6,12 +6,15 @@ export const ANSWER_STATUSES = ['answered', 'partial', 'refused'] as const;
 export const modelAnswerSchema = z.object({
   status: z.enum(ANSWER_STATUSES),
   answer: z.string().min(1),
-  citations: z.array(
-    z.object({
-      source: z.number().int().positive(),
-      article: z.string().min(1),
-    }),
-  ),
+  // The model sometimes omits the field when it has nothing to cite (e.g. a refusal).
+  citations: z
+    .array(
+      z.object({
+        source: z.number().int().positive(),
+        article: z.string().min(1),
+      }),
+    )
+    .default([]),
 });
 
 export type ModelAnswer = z.infer<typeof modelAnswerSchema>;
